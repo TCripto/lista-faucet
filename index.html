@@ -1,336 +1,692 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <!-- Favicon principal -->
-<link rel="icon" type="images/png" sizes="256x256" href="favicon-256.png">
+<link rel="icon" type="image/png" sizes="256x256" href="images/favicon-256.png">
 
 <!-- Compatibilidade com navegadores antigos -->
-<link rel="shortcut icon" href="images/favicon.ico" type="images/x-icon">
+<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
 
-<!-- (Opcional) ícones para dispositivos Apple -->
-<link rel="images/apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<!-- Ícone para dispositivos Apple -->
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
 
-<!-- (Opcional) Manifesto PWA -->
-<link rel="images/manifest" href="site.webmanifest">
+<!-- Manifesto PWA -->
+<link rel="manifest" href="images/site.webmanifest">
 
-<!-- (Opcional) tema da aba no mobile -->
-<meta name="theme-color" content="#0d0d0d">
+</head>
 
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>LISTA DE FAUCETS ATUALIZADA 2026 — A melhor lista</title>
-<meta name="description" content="As melhores faucets para Bitcoin, Litecoin, Dogecoin, Ethereum e mais. Lista atualizada 2025/2026 com pagamentos diretos via FaucetPay e auto-faucets verificados.">
-<meta name="keywords" content="faucet,bitcoin,litecoin,dogecoin,ethereum,tron,crypto,criptomoedas,ganhar bitcoin,faucetpay,autofaucet">
-<meta property="og:title" content="LISTA DE FAUCETS ATUALIZADA 2026 — Lista Faucet 2026" />
-<meta property="og:description" content="Lista completa de faucets: BTC, LTC, DOGE, ETH e mais. Atualizado para 2025/2026." />
-<meta property="og:type" content="website" />
-<meta name="twitter:card" content="summary_large_image" />
+<head>
+
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="Portal Top Crypto  faucets, satoshis, rádio ao vivo, notícias e conteúdo sobre criptomoedas.">
+<title>Portal Top Crypto | Faucets, Rádio e Notícias</title>
 <style>
-:root{--bg-light:#f6f7f9;--bg-dark:#0f1113;--card-light:#fff;--card-dark:#121417;--muted:#8b8f95;--accent-gold:#C7A252;--accent-ship:#4b6b86;--accent-lilac:#8b6ef6}
-*{box-sizing:border-box}html,body{height:100%;margin:0}body{background:linear-gradient(180deg,var(--bg-light),#fff);color:#111;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;transition:background .35s,color .35s}
-body.dark{background:linear-gradient(180deg,var(--bg-dark),#0b0c0d);color:#e9eef6}
-header{position:sticky;top:0;z-index:40;background:linear-gradient(90deg,var(--accent-ship),var(--accent-lilac));color:white;padding:10px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.brand{font-weight:800;font-size:20px;display:flex;align-items:center;gap:12px}
-.brand .logo{width:44px;height:44;border-radius:10px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--accent-gold),#e9c77a);color:#111;font-weight:800}
-.player{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,0.08);padding:6px 10px;border-radius:10px;flex:1;min-width:260px}
-.player button{background:transparent;border:1px solid rgba(255,255,255,0.3);padding:6px 10px;border-radius:8px;color:white;cursor:pointer;font-weight:700;font-size:16px}
-.player input[type=range]{width:80px;cursor:pointer}
-.player .label{font-size:13px;opacity:.95}
-.controls{margin-left:auto;display:flex;align-items:center;gap:10px}
-.theme-btn{background:transparent;border:1px solid rgba(255,255,255,0.2);color:white;padding:8px 10px;border-radius:8px;cursor:pointer}
-.wrap{max-width:1200px;margin:20px auto;padding:0 18px}
-h1{margin:8px 0 6px 0;font-size:24px}
-p.lead{margin:0 0 18px 0;color:var(--muted)}
-.coins{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:18px}
-.coin{border-radius:12px;padding:12px;display:flex;align-items:center;gap:12px;cursor:pointer;transition:transform .18s,box-shadow .18s}
-.coin:hover{transform:translateY(-6px);box-shadow:0 10px 30px rgba(2,6,23,0.12)}
-.coin .badge{width:44px;height:44;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800;color:white}
-.coin .meta{font-weight:700}
-.coin .sub{font-size:13px;color:var(--muted)}
-.ads-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:18px 0}
-.ad-slot{width:100%;height:120px;border-radius:10px;background:linear-gradient(180deg,rgba(0,0,0,0.04),rgba(0,0,0,0.02));display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:700;border:1px dashed rgba(0,0,0,0.06)}
-body.dark .ad-slot{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));border:1px dashed rgba(255,255,255,0.04)}
-.panel{background:var(--card-light);border-radius:12px;padding:12px;box-shadow:0 8px 30px rgba(11,15,20,0.06)}
-body.dark .panel{background:var(--card-dark)}
-table{width:100%;border-collapse:collapse;margin-top:10px}
-th,td{padding:10px 8px;text-align:left;border-bottom:1px solid rgba(0,0,0,0.04)}
-body.dark th, body.dark td{border-bottom:1px solid rgba(255,255,255,0.03)}
-th{font-size:13px;color:var(--muted)}
-footer{margin-top:18px;padding:18px;text-align:center;color:var(--muted)}
-@media (max-width:720px){.player{flex-direction:column;align-items:flex-start}.ad-slot{height:100px}}
+:root{
+ --bg:#080e19;--panel:#111c2d;--panel2:#17263b;--line:#293b55;
+ --gold:#f5c451;--cyan:#55d6e8;--green:#38d996;--text:#eef4ff;--muted:#aab8ce;
+ --red:#ff6878;--radius:14px;--max:1440px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 Arial,Helvetica,sans-serif}
+a{color:var(--cyan);text-decoration:none}
+a:hover{color:var(--gold);text-decoration:underline}
+button{font:inherit}
+header{background:#101827;border-bottom:1px solid var(--line);padding:13px 16px}
+.topbar{max-width:var(--max);margin:auto;display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center}
+.quote{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-width:0}
+.quote strong{display:block;color:var(--gold);font-size:1.1rem}
+.quote small,.muted{color:var(--muted)}
+.quote.right{text-align:right}
+.brand{text-align:center}
+.brand h1{margin:0;color:var(--gold);font-size:clamp(1.3rem,3vw,2.15rem);letter-spacing:.04em}
+.brand p{margin:2px 0 0;color:var(--muted);font-size:.84rem}
+.mini-radio{max-width:var(--max);margin:auto;padding:8px 16px;display:flex;align-items:center;justify-content:center;gap:12px;background:#0d1727;border-bottom:1px solid var(--line);font-size:.85rem}
+.radio-brand{color:var(--gold);white-space:nowrap;font-weight:bold}
+.radio-btn,.btn{border:1px solid #3c8394;background:#152b3c;color:var(--cyan);border-radius:7px;padding:7px 13px;font-weight:bold;cursor:pointer}
+.radio-btn:hover,.btn:hover{background:#20394b;color:var(--gold)}
+.radio-status{color:var(--muted);font-size:.78rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+nav{background:#16243a;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.navinner{max-width:var(--max);margin:auto;display:flex;justify-content:center;gap:5px;flex-wrap:wrap;padding:8px 12px}
+nav a{padding:8px 12px;border-radius:7px;color:var(--text);font-weight:bold;font-size:.9rem}
+nav a:hover{background:var(--panel2);text-decoration:none}
+.ticker{display:flex;align-items:center;gap:10px;background:var(--gold);color:#000;overflow:hidden;padding:7px 0;font-weight:bold}
+.ticker-label{flex:none;background:#111827;color:var(--gold);padding:4px 10px;margin-left:10px;border-radius:4px;font-size:.78rem}
+.ticker-window{overflow:hidden;white-space:nowrap;flex:1;color:#000}
+.ticker-track{display:inline-block;padding-left:100%;animation:scroll 180s linear infinite;color:#000!important}
+.ticker-window:hover .ticker-track{animation-play-state:paused}
+@keyframes scroll{to{transform:translateX(-100%)}}
+.page{max-width:var(--max);margin:20px auto;padding:0 14px}
+.layout{display:grid;grid-template-columns:180px minmax(0,1fr) 180px;gap:16px;align-items:start}
+.side{display:grid;gap:14px}
+.ad{border:1px dashed #52647e;background:var(--panel);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--muted);padding:10px;min-height:150px}
+.ad b{color:var(--gold);font-size:.8rem;letter-spacing:.06em}
+.ad small{font-size:.72rem}
+.ad.square{aspect-ratio:1/1;min-height:0}
+/* [ALTERAR AQUI] Imagens de publicidade: substitua o conteúdo dos blocos .ad por <a><img ...></a>. */
+.ad img,.banner-img{width:100%;height:100%;object-fit:cover;border-radius:8px;display:block}
+.ad a{display:block;width:100%;height:100%;color:inherit}
+.edit-hint{display:block;margin-top:6px;color:#f5c451;font-size:.68rem;font-weight:bold}
+.faucet-logo{width:48px;height:48px;object-fit:contain;flex:none;background:#fff;border-radius:9px;padding:4px}
+.faucet{justify-content:flex-start}
+.faucet a{margin-left:auto}
+.hero{position:relative;overflow:hidden;border-radius:var(--radius);border:1px solid var(--line);background:#111d30;box-shadow:0 12px 30px #0004}
+.slides{position:relative;aspect-ratio:16/7;min-height:205px;max-height:440px}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .7s ease;display:flex;align-items:end;padding:clamp(20px,4vw,38px);background-size:cover;background-position:center}
+.slide.active{opacity:1}
+.slide:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#06101bf0,transparent 85%)}
+.slide-copy{position:relative;max-width:720px}
+.slide h2{font-size:clamp(1.4rem,3.2vw,2.5rem);line-height:1.1;margin:0 0 8px;color:#fff}
+.slide p{margin:0;color:#e3ebf8}
+.dots{position:absolute;right:17px;bottom:15px;display:flex;gap:7px;z-index:2}
+.dot{border:0;border-radius:50%;width:10px;height:10px;padding:0;background:#ffffff80;cursor:pointer}
+.dot.active{background:var(--gold);transform:scale(1.2)}
+.section{margin-top:22px;scroll-margin-top:65px}
+.section h2{font-size:1.15rem;margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.section-intro{color:var(--muted);margin:-5px 0 13px;font-size:.9rem}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px}
+.card h3{margin:0 0 6px;color:var(--gold);font-size:1rem}
+.card p{margin:0 0 10px;color:var(--muted);font-size:.88rem}
+.card .btn{display:inline-block;font-size:.82rem}
+.ad-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ad-wide{aspect-ratio:4/3;min-height:110px}
+.faucet-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.faucet{position:relative;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:112px;background:linear-gradient(135deg,var(--panel),#15243a);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;padding:15px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.faucet:hover{transform:translateY(-2px);border-color:#806b39;box-shadow:0 8px 22px #0003}
+.faucet-info{min-width:0}
+.faucet strong{display:block;color:var(--text);font-size:.98rem;margin-bottom:4px}
+.faucet small{display:block;color:var(--muted);line-height:1.4}
+.faucet-tag{display:inline-block;margin-top:8px;padding:3px 7px;border-radius:5px;background:#26364a;color:var(--cyan);font-size:.68rem;font-weight:bold;letter-spacing:.04em;text-transform:uppercase}
+.faucet a{flex:none;white-space:nowrap;font-size:.8rem;border:1px solid #3c8394;background:#152b3c;color:var(--cyan);border-radius:7px;padding:7px 10px;font-weight:bold}
+.faucet a:hover{background:#20394b;color:var(--gold);text-decoration:none}
+.faucet-placeholder{border-style:dashed;border-left-color:var(--cyan);background:#101a29}
+.news-tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.news-tools button{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:7px 11px;border-radius:7px;cursor:pointer}
+.news-tools button.active{background:var(--gold);color:#111827;border-color:var(--gold);font-weight:bold}
+.news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.news-item{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px}
+.news-item .category{font-size:.7rem;text-transform:uppercase;color:var(--gold);font-weight:bold;letter-spacing:.06em}
+.news-item a{display:block;color:var(--text);font-weight:bold;margin:5px 0}
+.news-item a:hover{color:var(--cyan)}
+.news-item small{color:var(--muted)}
+.status{color:var(--muted);font-size:.86rem;padding:12px}
+.donation{display:grid;grid-template-columns:1fr minmax(260px,.8fr);gap:18px;align-items:start}
+.donation-coins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:15px}
+.coin-option{display:flex;align-items:center;gap:10px;min-width:0;text-align:left;border:1px solid var(--line);background:linear-gradient(135deg,var(--panel2),#101a29);color:var(--text);border-radius:10px;padding:11px;cursor:pointer;transition:border-color .2s,transform .2s,background .2s}
+.coin-option:hover{transform:translateY(-2px);border-color:var(--gold)}
+.coin-option.active{border:2px solid var(--gold);background:#2b2618}
+.coin-option img{width:34px;height:34px;object-fit:contain;flex:none}
+.coin-letter-logo{display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:50%;background:#18a999;color:#fff;font-weight:900;font-size:1rem}
+.coin-option strong{display:block;font-size:.86rem;line-height:1.2}
+.coin-option small{display:block;color:var(--muted);font-size:.7rem;margin-top:3px}
+.qr-box{text-align:center;overflow-wrap:anywhere;min-height:250px;border:1px solid var(--line);border-radius:12px;background:#0c1625;padding:16px}
+.qr-box img.qr-image{width:210px;max-width:100%;background:#fff;padding:7px;border-radius:8px}
+.qr-coin-title{color:var(--gold);margin:0 0 10px}
+.qr-address{font-size:.75rem;color:var(--muted);overflow-wrap:anywhere;margin:10px 0}
+.copy-address{border:1px solid #3c8394;background:#152b3c;color:var(--cyan);border-radius:7px;padding:7px 12px;cursor:pointer}
+.copy-address:hover{background:#20394b;color:var(--gold)}
+.info-note{font-size:.8rem;color:var(--muted)}
+footer{margin-top:30px;background:#101827;border-top:1px solid var(--line);padding:24px 14px;color:var(--muted);text-align:center}
+footer strong{color:var(--gold)}
+footer p{margin:5px 0}
+@media(max-width:1050px){.layout{grid-template-columns:1fr}.side{grid-template-columns:repeat(4,minmax(0,1fr));order:2}.main{order:1}.ad.square{aspect-ratio:4/3}}
+@media(max-width:680px){
+ .topbar{grid-template-columns:1fr 1fr;gap:8px}.brand{grid-column:1/-1;grid-row:1}.quote{font-size:.8rem}.quote strong{font-size:.95rem}
+ .mini-radio{justify-content:flex-start;padding:7px 10px;gap:8px}.radio-status{font-size:.72rem}
+ .navinner{gap:2px}nav a{padding:7px 8px;font-size:.8rem}
+ .page{padding:0 10px;margin:12px auto}.side{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .slides{aspect-ratio:4/3;min-height:220px}.slide{padding:18px}
+ .cards{grid-template-columns:1fr}.ad-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .faucet-list,.news-grid{grid-template-columns:1fr}.faucet{min-height:100px}.donation{grid-template-columns:1fr}.donation-coins{grid-template-columns:repeat(2,minmax(0,1fr))}.ticker{font-size:.82rem}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <header>
-  <div class="brand">
-    <div class="logo"><img src="images/logo.png" width="50" height="50"></div>
-    <div>
-      <div>Lista Faucet</div>
-      <div style="font-size:12px;opacity:.9">Multi-Crypto • faucet</div>
-    </div>
-  </div>
-
-  <div class="player" id="playerBox">
-    <button id="playBtn" aria-label="play">▶️</button>
-    <input id="volume" type="range" min="0" max="1" step="0.05" value="0.8" aria-label="volume">
-    <div class="label" id="radioHint">Clique para ouvir a rádio 🎵</div>
-    <audio id="radio" preload="none"></audio>
-  </div>
-
-  <div class="controls">
-    <button class="theme-btn" id="themeToggle">🌙 Escuro</button>
-  </div>
+ <div class="topbar">
+  <div class="quote"><span>₿ Bitcoin (BTC)</span><strong id="btc-price">Carregando...</strong><small id="btc-change">Cotação em USD</small></div>
+  <div class="brand"><h1>⚡ PORTAL TOP CRYPTO ⚡</h1><p>Faucets • Notícias • Rádio ao vivo • Conhecimento</p></div>
+  <div class="quote right"><span>💵 Dólar (USD/BRL)</span><strong id="usd-price">Carregando...</strong><small id="usd-update">Cotação em reais</small></div>
+ </div>
 </header>
 
-<main class="wrap">
-  <h1>Lista Faucet atualizada 2026</h1>
-  <p class="lead">Selecione uma Crypto para ver faucets. Nessa lista voce encontra sites que pagam diretamente 1 satoshi na FaucetPay e outros que voce precisa acumular 200 satoshis como a adBTC (demora uns 15 min. por dia e completa em 4 ou 5 dias) da mesma forma para as outras altcoins, escolha e bons lucros..</p>
-
-  <!-- ADS #1 -->
-  <section class="ads-grid" id="adsTop">
-    <div class="ad-slot">
-      <div align="center"><a href="https://viefaucet.com?r=6ac57e5cc8a8976971812eeb" target="new"><img src="images/viefaucet.gif" width="355" height="100"></a></div>
-    </div>
-    <div align="center"><a href="https://aruble.net/?ref=CBDC38C88D" target="new"><img src="images/aruble-crypto-faucet.jpg" width="355" height="100"></a></div>
-    </div>
-  </section>
-
-  <section class="coins" id="coinsGrid"></section>
-
-  <section class="panel" id="coinPanel">
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
-      <div><h2 id="coinTitle">Selecione uma moeda</h2><div id="coinSubtitle" style="color:var(--muted)"></div></div>
-    </div>
-    <table id="faucetTable"><thead><tr><th>Nome</th><th>Recompensa</th><th>Intervalo</th><th>Status</th><th>Ação</th></tr></thead><tbody></tbody></table>
-  </section>
-
-  <!-- ADS MID -->
-  <section class="ads-grid" id="adsMid" style="margin-top:12px">
-    <div class="ad-slot">
-      <div align="center"><a href="https://aruble.net/?ref=CBDC38C88D" target="new"><img src="images/aruble-crypto-faucet.jpg" width="355" height="100"></a></div>
-    </div>
-  </section>
-</main>
-
-<!-- ADS FOOTER -->
-<section style="max-width:1200px;margin:10px auto;padding:0 18px;">
-  <div class="ad-slot">
-    <div align="center"><a href="https://faucetpay.io/?r=1492892" target="new"><img src="images/earn-and-exchange-468x60.gif" width="468" height="60"></a></div>
-  </div>
+<section class="mini-radio" aria-label="Player da rádio">
+ <span class="radio-brand">📻 RÁDIO RED PILL</span>
+ <button class="radio-btn" id="radioPlay" type="button">▶ Ouvir</button>
+ <span class="radio-status" id="radioStatus" aria-live="polite">Pronto para transmitir</span>
+ <audio id="radioAudio" preload="none"></audio>
 </section>
 
-<footer>© Lista Faucet 2026</footer>
+<nav aria-label="Menu principal"><div class="navinner">
+ <a href="#inicio">Início</a><a href="#faucets">Lista Faucet</a><a href="#shortlinks">Shortlinks</a>
+ <a href="#noticias">Notícias</a><a href="#tutoriais">Tutoriais</a><a href="#doacoes">Doações</a>
+</div></nav>
+
+<div class="ticker"><span class="ticker-label">DESTAQUES</span><div class="ticker-window"><div class="ticker-track" id="tickerText">Bem-vindo ao Portal Top Crypto • Acumule satoshis com responsabilidade • Pesquise antes de investir • Nunca compartilhe sua frase-semente •</div></div></div>
+
+<main class="page" id="inicio">
+ <div class="layout">
+  <aside class="side" aria-label="Publicidade esquerda">
+   <!-- [ALTERAR LINK + IMAGEM] Troque o href e o src fictícios pelo link e imagem do anunciante. -->
+    <div class="ad square"><a href="https://aruble.net/?ref=CBDC38C88D" target="_blank" rel="noopener noreferrer"><img src="images/aruble-200x200-png.png" alt="Aruble Faucet"></a><small></small><span class="edit-hint">Aruble Faucet</span></div>
+   <!-- [ALTERAR LINK + IMAGEM] Troque o href e o src fictícios pelo link e imagem do anunciante. -->
+    <div class="ad square"><a href="https://r.adbtc.top/3200289" target="_blank" rel="noopener noreferrer"><img src="images/adbtc.JPG" alt="Adbtc"></a><small></small><span class="edit-hint">Adbtc</span></div>
+  </aside>
+
+  <div class="main">
+   <section class="hero" aria-label="Destaques">
+    <div class="slides" id="slides">
+     <!-- [ALTERAR IMAGEM 1] Troque a URL fictícia abaixo pela imagem do seu banner (ideal: 1600x700). -->
+      <article class="slide active" style="background-image:linear-gradient(120deg,#092542aa,#07566aaa),url('images/explore.jpg'),linear-gradient(120deg,#092542,#07566a 55%,#121d38)"><div class="slide-copy"><h2>ACUMULE SATOSHIS!</h2><p>Encontre faucets, shortlinks e tarefas para explorar o universo das criptomoedas.</p></div></article>
+     <!-- [ALTERAR IMAGEM 2] Substitua banner-lista-faucet.jpg pela sua imagem. -->
+      <article class="slide" style="background-image:linear-gradient(120deg,#20113faa,#6c2c78aa),url('images/acumule sats.png'),linear-gradient(120deg,#20113f,#6c2c78 55%,#15213c)"><div class="slide-copy"><h2>LISTA FAUCET</h2><p>Diretório de sites, recompensas e oportunidades. Confira as regras de cada plataforma.</p></div></article>
+     <!-- [ALTERAR IMAGEM 3] Substitua banner-noticias.jpg pela sua imagem. -->
+      <article class="slide" style="background-image:linear-gradient(120deg,#092c22aa,#17634daa),url('images/noticias-crypto.jpg'),linear-gradient(120deg,#092c22,#17634d 55%,#17243b)"><div class="slide-copy"><h2>NOTÍCIAS E MERCADO</h2><p>Acompanhe atualizações de Bitcoin, altcoins, economia e cenário internacional.</p></div></article>
+     <!-- [ALTERAR IMAGEM 4] Substitua banner-radio.jpg pela sua imagem. -->
+      <article class="slide" style="background-image:linear-gradient(120deg,#41230baa,#a15a14aa),url('images/radio.jpg'),linear-gradient(120deg,#41230b,#a15a14 55%,#17243b)"><div class="slide-copy"><h2>RÁDIO TOP CRYPTO</h2><p>Música e conteúdo para acompanhar sua jornada cripto.</p></div></article>
+    </div>
+    <div class="dots" id="dots"><button class="dot active" aria-label="Banner 1" data-slide="0"></button><button class="dot" aria-label="Banner 2" data-slide="1"></button><button class="dot" aria-label="Banner 3" data-slide="2"></button><button class="dot" aria-label="Banner 4" data-slide="3"></button></div>
+   </section>
+
+  <section class="section" aria-label="Publicidade">
+    <h2>📢 Espaço para faucets e parceiros Anuncie seu link  (radioredpill@proton.me)</h2>
+
+    <div class="ad-row" id="banners-aleatorios">
+
+        <!-- ESPAÇO PUBLICITÁRIO 1 -->
+        <div class="ad ad-wide banner-slot" data-slot="1"></div>
+
+        <!-- ESPAÇO PUBLICITÁRIO 2 -->
+        <div class="ad ad-wide banner-slot" data-slot="2"></div>
+
+        <!-- ESPAÇO PUBLICITÁRIO 3 -->
+        <div class="ad ad-wide banner-slot" data-slot="3"></div>
+
+        <!-- ESPAÇO PUBLICITÁRIO 4 -->
+        <div class="ad ad-wide banner-slot" data-slot="4"></div>
+
+    </div>
+</section>
 
 <script>
-const RADIO_STREAM = 'https://stream.zeno.fm/acudsaq9tytvv';
-const audio = document.getElementById('radio');
-const playBtn = document.getElementById('playBtn');
-const volume = document.getElementById('volume');
-const radioHint = document.getElementById('radioHint');
-audio.src = RADIO_STREAM;
-audio.crossOrigin = 'anonymous';
-audio.volume = parseFloat(volume.value);
-let isPlaying = false;
-playBtn.addEventListener('click', async () => {
-  try {
-    if (!isPlaying) {
-      await audio.play();
-      isPlaying = true;
-      playBtn.textContent = '⏸️';
-      radioHint.textContent = 'Tocando — Radio Musica e Papo Bitcoin';
-    } else {
-      audio.pause();
-      isPlaying = false;
-      playBtn.textContent = '▶️';
-      radioHint.textContent = 'Clique para ouvir 🎵';
-    }
-  } catch (err) {
-    radioHint.textContent = 'Erro ao iniciar a rádio — clique novamente';
-  }
-});
-volume.addEventListener('input', () => { audio.volume = parseFloat(volume.value); });
-window.addEventListener('load', () => {
-  setTimeout(() => { if (!isPlaying) radioHint.textContent = 'Clique no ▶️ para ouvir a rádio'; }, 700);
-});
-const themeToggle = document.getElementById('themeToggle');
-const saved = localStorage.getItem('theme');
-if (saved === 'dark') { document.body.classList.add('dark'); themeToggle.textContent = '☀️ Claro'; }
-themeToggle.addEventListener('click', () => {
-  document.body.classList.toggle('dark');
-  const d = document.body.classList.contains('dark');
-  themeToggle.textContent = d ? '☀️ Claro' : '🌙 Escuro';
-  localStorage.setItem('theme', d ? 'dark' : 'light');
-});
+(function () {
 
-/* COINS */
-const coins = {
-  btc: { name: 'Bitcoin', color: '#f7931a', sample: [
-    {name:'adBTC',reward:'1-2 sat',time:'15s',status:'Ativo',link:'https://r.adbtc.top/3200289'},
-    {name:'faucetbravo.fun',reward:'1-4 sat',time:'5 min',status:'Ativo',link:'https://faucetbravo.fun/?r=1ANmGKQxfPYBYEF3JrJsHJD54N4SnATL1Y'},
-    {name:'Coin Diversity',reward:'auto satoshis',time:'Auto',status:'Ativo',link:'http://coindiversity.io/free-coins?r=1JReTPHGc2uEzG4vCUTmvpbBsHDVJ2nGv6'},
-    {name:'DutchyCorp',reward:'até 100 sat',time:'15 seg',status:'Ativo',link:'https://autofaucet.dutchycorp.space/?r=Edin'},
-    {name:'BonusBitcoin',reward:'até 100 sat',time:'15 min',status:'Ativo',link:''}
-  ]},
-  eth: { name: 'Ethereum', color: '#3C3C3D', sample: [
-    {name:'Claim Free ETH',reward:'2 sat ETH',time:'5',status:'Ativo',link:'https://claimfreecoins.io/ethereum-faucet/?r=musicaepapobitcoin@proton.me'},
-    {name:'satoshifaucet',reward:'2-3 sat ETH ',time:'10 seg',status:'Ativo',link:' https://satoshifaucet.io/?r=89508'},
-    {name:'Bee ETH',reward:'2 sat ETH',time:'1 min',status:'Ativo',link:'https://beefaucet.org/eth-faucet/?r=musicaepapobitcoin@proton.me'},
-    {name:'onlyfaucet',reward:'2-3sat ETH',time:'5 seg',status:'Ativo',link:'https://onlyfaucet.com/?r=10940'},
-    {name:'RsFaucet',reward:'5 sat ETH',time:'5 min',status:'Ativo',link:'https://rsfaucet.com/r/BftgQa'}
-  ]},
-  doge: { name: 'Dogecoin', color: '#C2A633', sample: [
-    {name:'ClaimFreeCoins',reward:'0.00006600  DOGE',time:'1 min',status:'Ativo',link:'https://claimfreecoins.io/dogecoin-faucet/?r=musicaepapobitcoin@proton.me'},
-    {name:'CRYPTO-TARGET',reward:'0.00587261 DOGE',time:'1h',status:'Ativo',link:'https://target.1eon-uno.top/?r=Ednelson80'},
-    {name:'faucetbr',reward:'autoclaim',time:'auto',status:'Ativo',link:'Ref link: https://faucetbr.tk/doge?r=Ednelson80'},
-    {name:'faucetdoguecoin',reward:'0.00024604 DOGE',time:'20 seg',status:'Ativo',link:'https://faucetdoguecoin.pw/?ref=1515'},
-    {name:'satoshifaucet',reward:'0.00064329 DOGE',time:'10 seg',status:'Ativo',link:' https://satoshifaucet.io/?r=89508'}
-  ]},
-  ltc: { name: 'Litecoin', color: '#bebebe', sample: [
-    {name:'Fastcoin',reward:'0.00000025 LTC',time:'1 min',status:'Ativo',link:'https://fastcoin.ga/ltc?r=MF7mLQBwSQtDQhQteHFpdaDmDhrLE5bQV5'},
-    {name:'LITECOIN FAUCET',reward:'0.00000025 LTC',time:'Auto',status:'Ativo',link:'https://litecoinfaucet.com/?r=MF7mLQBwSQtDQhQteHFpdaDmDhrLE5bQV5'},
-    {name:'Claim Free LTC',reward:'0.00000012 LTC',time:'1 min',status:'Ativo',link:'https://claimfreecoins.io/litecoin-faucet/?r=musicaepapobitcoin@proton.me'},
-    {name:'ClaimClicks - Top Manual Faucet',reward:'0.00000151 LTC',time:'5 min',status:'Ativo',link:'https://claimclicks.com/ltc/?r=Ednelson80'},
-    {name:'onlyfaucet',reward:'0.00000012 LTC',time:'1 min',status:'Ativo',link:'https://onlyfaucet.com/?r=10940'}
-  ]},
-  trx: { name: 'TRON', color: '#EB0028', sample: [
-    {name:'target',reward:'0.005 TRX',time:'1 h',status:'Ativo',link:'https://target.1eon-uno.top/?r=Ednelson80'},
-    {name:'TRX Faucet',reward:'0.00031971 TRX',time:'10 seg',status:'Ativo',link:'https://mo1be.com/?r=TLXTj7ia2Y9JAdgVGUcBZdkUXRV2Fw7Bua'},
-    {name:'DutchyCorp',reward:'auto TRX',time:'Auto',status:'Ativo',link:'https://autofaucet.dutchycorp.space/?r=Edin'},
-    {name:'satoshifaucetTRX',reward:'0.00036841 TRX',time:'10 seg',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'},
-    {name:'tronxminer',reward:'auto miner',time:'auto',status:'Ativo',link:'https://tronxminer.com/r/214713892'}
-  ]},
-  bch: { name: 'Bitcoin Cash', color: '#4CCA47', sample: [
-    {name:'DutchyCorp',reward:'0.00001 BCH',time:'15 min',status:'Ativo',link:'https://autofaucet.dutchycorp.space/?r=Edin'},
-    {name:'FC Network',reward:'0.00000018 BCH',time:'20 min',status:'Ativo',link:'https://forumcoin.win/faucets.php?r=bitcoincash:qqddghfnmgqtqn0r783mj2j9c7zlxjgg2q3dev5mxs'},
-    {name:'claimfreecoins',reward:'0.00000003 BCH',time:'1 min',status:'Ativo',link:'https://claimfreecoins.io/bch-faucet/?r=musicaepapobitcoin@proton.me'},
-    {name:'RsFaucet',reward:'0.00000031 BCH',time:'5 min',status:'Ativo',link:'https://rsfaucet.com/r/BftgQa'},
-    {name:'Bee BCH',reward:'0.0001 BCH',time:'15 min',status:'Ativo',link:'https://beefaucet.org/bch-faucet/?r=musicaepapobitcoin@proton.me'}
-  ]},
-  dash: { name: 'Dash', color: '#008DE4', sample: [
-    {name:'Claimfreecoins',reward:'0.00000030 DASH',time:'1 min',status:'Ativo',link:'https://claimfreecoins.io/dash-faucet/?r=musicaepapobitcoin@proton.me'},
-    {name:'ClaimClicks ',reward:'0.00000106 DASH ',time:'1 min',status:'Ativo',link:'https://claimclicks.com/dash/?r=Ednelson80'},
-    {name:'onlyfaucet',reward:'0.00000106 DASH',time:'5 min',status:'Ativo',link:'https://onlyfaucet.com/?r=10940'},
-    {name:'Satoshifaucet',reward:'0.000001 DASH',time:'10 seg',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'},
-    {name:'beefaucet',reward:'0.00000150 DASH',time:'1 min',status:'Ativo',link:'https://beefaucet.org/dash-faucet/?r=musicaepapobitcoin@proton.me'}
-  ]},
-  zec: { name: 'Zcash', color: '#F4B728', sample: [
-    {name:'DutchyCorp',reward:'auto ZEC',time:'Auto',status:'Ativo',link:'https://autofaucet.dutchycorp.space/?r=Edin'},
-    {name:'Satoshifaucet',reward:'0.00000025 ZEC',time:'10 seg',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'},
-    {name:'Onlyfaucet',reward:'0.00000025 ZEC',time:'5 seg',status:'Ativo',link:'https://onlyfaucet.com/?r=10940'},
-    {name:'Coininsly',reward:'0.00000026 ZEC',time:'1 min',status:'Ativo',link:'https://coininsly.com/?ref=10803'},
-    {name:'rsfaucet',reward:'0.00000036 ZEC',time:'5 min',status:'Ativo',link:'https://rsfaucet.com/r/BftgQa'}
-  ]},
-  usdt: { name: 'Tether USDT', color: '#26A17B', sample: [
-    {name:'Claim Free USDT',reward:'0.00008000 USDT',time:'1 min',status:'Ativo',link:'https://claimfreecoins.io/tether-faucet/?r=musicaepapobitcoin@proton.me'},
-    {name:'FC Network',reward:'auto USDT',time:'Auto',status:'Ativo',link:'https://forumcoin.win/ton/?r=musicaepapobitcoin@proton.me'},
-	{name:'bagi.co',reward:'0.00020000 USDT',time:'2 min',status:'Ativo',link:'https://bagi.co.in/index.php?ref=117487'},
-	{name:'keran.co',reward:'0.00020000 USDT',time:'2 min',status:'Ativo',link:'https://keran.co/index.php?ref=122951'},
-	 ]},
-  // NOVAS MOEDAS
-  dgb:{name:'DigiByte',color:'#0066cc',sample:
-  [{name:'DGB',reward:'0.00060835 DGB',time:'1 min',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'},
-  {name:'Coindoog',reward:'0.00010835 DGB',time:'5 min',status:'Ativo',link:'https://coindoog.com/?r=24405'},
-  {name:'Cryptofuture',reward:'0.00020035 DGB',time:'5 min',status:'Ativo',link:'https://cryptofuture.co.in/?r=3077'},
-  {name:'Freedgb',reward:'0.00921964 DGB',time:'1 h',status:'Ativo',link:'https://freedgb.com/?r=DTyP6gdr5qLMbqHbXQBJcKgZ9tKvMpgu6T'},
-  {name:'ClaimClicks ',reward:'0.01346566 DGB',time:'3 min',status:'Ativo',link:'https://claimclicks.com/dgb/?r=Ednelson80'}]},
-  fey:{name:'Feyorra',color:'#a020f0',sample:
-  [{name:'Satoshifaucet',reward:'0.01278928 FEY',time:'10 Seg',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'},
-  {name:'Bagi.Co.in - FEY',reward:'0.02464020 FEY',time:'2 min',status:'Ativo',link:'https://bagi.co.in/index.php?ref=117487'},
-  {name:'keran.co',reward:'0.02464020 FEY',time:'2 min',status:'Ativo',link:'https://keran.co/index.php?ref=122951'},
-  {name:'claimfreecoins',reward:'0.00600000 FEY',time:'1 min',status:'Ativo',link:'https://claimfreecoins.io/feyorra-faucet/?r=musicaepapobitcoin@proton.me'},
-  {name:'Rsfaucet',reward:'0.01830478 FEY',time:'5 min ',status:'Ativo',link:'https://rsfaucet.com/r/BftgQa'}]},
-  bnb:{name:'Binance Coin',color:'#f3ba2f',sample:
-  [{name:'satoshifaucet',reward:'0.00000011 BNB',time:'10 seg',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'},
-  {name:'claimclicks',reward:'0.00000011 BNB',time:'3 min',status:'Ativo',link:'https://claimclicks.com/bnb/?r=Ednelson80'},
-  {name:'beefaucet',reward:'0.00000007 BNB',time:'1 min',status:'Ativo',link:'https://beefaucet.org/bnb-faucet/?r=musicaepapobitcoin@proton.me'},
-  {name:'Rsfaucet',reward:'0.00000016 BNB',time:'5 min',status:'Ativo',link:'https://rsfaucet.com/r/BftgQa'},
-  {name:'chillfaucet',reward:'0.0000001 BNB',time:'30 seg',status:'Ativo',link:'https://chillfaucet.in/?r=22169&xpost=true'}]},
-  sol:{name:'Solana',color:'#000080',sample:
-  [{name:'satoshifaucet',reward:'0.00000065 SOL',time:'10 Seg',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'},
-  {name:'bagi.co',reward:'0.00000120 SOL',time:'2 min',status:'Ativo',link:'https://bagi.co.in/index.php?ref=117487'},
-  {name:'beefaucet',reward:'0.00000032 SOL',time:'1 min',status:'Ativo',link:'https://beefaucet.org/sol-faucet/?r=musicaepapobitcoin@proton.me'},
-  {name:'claimclicks',reward:'0.00000112 SOL',time:'3 min',status:'Ativo',link:'https://claimclicks.com/sol/?r=Ednelson80'},
-  {name:'Keran.Co - BNB',reward:'0.00000120 SOL',time:'2 min',status:'Ativo',link:'https://keran.co/index.php?ref=122951'}]},
-  xrp:{name:'Ripple',color:'#346aa9',sample:
-  [{name:'claimfreecoins',reward:'0.00002500 XRP',time:'3 min',status:'Ativo',link:'https://claimfreecoins.io/ripple-faucet/?r=musicaepapobitcoin@proton.me'},
-  {name:'Rsfaucet',reward:'0.00006376 XRP',time:'5 min',status:'Ativo',link:'https://rsfaucet.com/r/BftgQa'},
-  {name:'beefaucet',reward:'0.00002500 XRP',time:'1 min',status:'Ativo',link:'https://beefaucet.org/xrp-faucet/?r=musicaepapobitcoin@proton.me'},
-  {name:'keran',reward:'0.00008500 XRP',time:'2 min',status:'Ativo',link:'https://keran.co/index.php?ref=122951'},
-   {name:'satoshifaucet',reward:'0.00004468 XRP',time:'10 Seg',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'}]},
-  pol:{name:'Polygon',color:'#8247e5',sample:
-  [{name:'Satoshi Faucet',reward:'0.00062082 POL',time:'10 Seg',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'},
-  {name:'keran',reward:'0.00112740 POL',time:'2 min',status:'Ativo',link:'https://keran.co/index.php?ref=122951'},
-  {name:'beefaucet',reward:'0.00030000 POL',time:'1 min',status:'Ativo',link:'https://beefaucet.org/matic-faucet/?r=musicaepapobitcoin@proton.me'},
- {name:'bagi.co',reward:'0.00112740 POL',time:'2 min',status:'Ativo',link:'https://bagi.co.in/index.php?ref=117487'},
-  {name:'',reward:'',time:'',status:'',link:''}]},
-  ada:{name:'Cardano',color:'#0033ad', sample:
-  [{name:'Satoshi Faucet',reward:'0.00019174 ADA',time:'10 Seg',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'},
-   {name:'keran',reward:'0.00036500 ADA',time:'2 min',status:'Ativo',link:'https://keran.co/index.php?ref=122951'},
-  {name:'beefaucet',reward:'0.00007500 ADA',time:'1 min',status:'Ativo',link:'https://beefaucet.org/ada-faucet/?r=musicaepapobitcoin@proton.me'},
-  {name:'bagi.co',reward:'0.00036900 ADA',time:'2 min',status:'Ativo',link:'https://bagi.co.in/index.php?ref=117487'},
-  {name:'',reward:'',time:'',status:'',link:''}]},
-  ton:{name:'Toncoin',color:'#0098ea',sample:
-  [{name:'Satoshi Faucet',reward:'0.00007653 TON',time:'10 Seg',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'},
-  {name:'keran',reward:'0.00010200 TON',time:'2 min',status:'Ativo',link:'https://keran.co/index.php?ref=122951'},
- {name:'beefaucet',reward:'0.00002300 TON',time:'1 min',status:'Ativo',link:'https://beefaucet.org/ton-faucet/?r=musicaepapobitcoin@proton.me'},
-  {name:'bagi.co',reward:'0.00010240 TON',time:'2 min',status:'Ativo',link:'https://bagi.co.in/index.php?ref=117487'},
-  {name:'',reward:'',time:'',status:'',link:''}]},
-  xlm:{name:'Stellar',color:'#08b5e5',sample:
-  [{name:'Satoshi Faucet',reward:'0.00037426 XLM',time:'10 Seg',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'},
-   {name:'beefaucet',reward:'0.00018000 XLM',time:'1 min',status:'Ativo',link:'https://beefaucet.org/xlm-faucet/?r=musicaepapobitcoin@proton.me'},
- {name:'keran',reward:'0.00071340 XLM',time:'2 min',status:'Ativo',link:'https://keran.co/index.php?ref=122951'},
-  {name:'bagi.co',reward:'0.00071740 XLM',time:'2 min',status:'Ativo',link:'https://bagi.co.in/index.php?ref=117487'},
-  {name:'',reward:'',time:'',status:'',link:''}]},
-  usdc:{name:'USD Coin',color:'#2775ca',sample:
-  [{name:'Satoshi Faucet',reward:'0.00011002 USDC',time:'10 Seg',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'},
-   {name:'beefaucet',reward:'0.00008000 USDC',time:'1 min',status:'Ativo',link:'https://beefaucet.org/usdc-faucet/?r=musicaepapobitcoin@proton.me'},
-  {name:'keran',reward:'0.00020000 USDC',time:'2 min',status:'Ativo',link:'https://keran.co/index.php?ref=122951'},
-  {name:'bagi.co',reward:'0.00020000 USDC',time:'2 min',status:'Ativo',link:'https://bagi.co.in/index.php?ref=117487'},
-  {name:'',reward:'',time:'',status:'',link:''}]},
-  xmr:{name:'Monero',color:'#ff6600',sample:
-  [{name:'Satoshi Faucet',reward:'0.00000030 XMR',time:'10 Seg',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'},
-   {name:'beefaucet',reward:'0.00000030 XMR',time:'1 min',status:'Ativo',link:'https://beefaucet.org/xmr-faucet/?r=musicaepapobitcoin@proton.me'},
-   {name:'keran',reward:'0.00000060 XMR',time:'2 min',status:'Ativo',link:'https://keran.co/index.php?ref=122951'},
-   {name:'bagi.co',reward:'0.00000060 XMR',time:'2 min',status:'Ativo',link:'https://bagi.co.in/index.php?ref=117487'},
-  {name:'',reward:'',time:'',status:'',link:''}]},
-  tara:{name:'Taraxa',color:'#00aaff',sample:
-  [{name:'Satoshi Faucet',reward:'0.16055046 TARA',time:'10 Seg',status:'Ativo',link:'https://satoshifaucet.io/?r=89508'},
-  {name:'keran',reward:'0.30767800 TARA',time:'2 min',status:'Ativo',link:'https://keran.co/index.php?ref=122951'},
-  {name:'bagi.co',reward:'0.30802400 TARA',time:'2 min',status:'Ativo',link:'https://bagi.co.in/index.php?ref=117487'},
-  {name:'',reward:'',time:'',status:'',link:''},
-  {name:'',reward:'',time:'',status:'',link:''}]},
+    // CADASTRO DOS 20 BANNERS
+    const banners = {
+
+        1: [
+            {img:"images/onliaucet.jpg", link:"https://onlyfaucet.com/?r=10940", alt:"Onliaucet"},
+            {img:"images/faucetbravo.jpg", link:"https://faucetbravo.fun/?r=1MZ1d5G81dwvJ3FAehAaDTX6mGVFatc7X2", alt:"Faucetbravo"},
+            {img:"images/satoshi-faucet.jpg", link:"https://satoshifaucet.io/?r=89508", alt:"Satoshi-Faucet 4"},
+            {img:"images/pandafaucet.jpg", link:"https://pandafaucet.com/?ref=25831", alt:"Panda Faucet"}
+        ],
+
+        2: [
+            {img:"images/faucetpayme.jpg", link:"https://faucetpayme.com/?ref=44023", alt:"Faucetpayme"},
+            {img:"images/viefauce200x200.gif", link:"https://viefaucet.com/?r=6ac57e5cc8a8976971812eeb", alt:"Viefaucet"},
+            {img:"images/faucetpepe.jpg", link:"https://faucetpepe.xyz/?r=11568", alt:"faucetpepe"}
+        ],
+
+        3: [
+            {img:"images/anucie-aqui4-200x150.jpg", link:"", alt:"Publicidade 1"},
+            {img:"images/99faucet.jpg", link:"https://99faucet.com/?r=37067", alt:"99faucet"},
+            {img:"images/keran.jpg", link:"https://keran.co/index.php?ref=147551", alt:"Keran"},
+            {img:"images/spaceshooter.jpg", link:"https://spaceshooter.net/?r=19683", alt:"spaceshooter"},
+            {img:"images/bagi.jpg", link:"https://bagi.co.in/index.php?ref=136716", alt:"bagi"}
+        ],
+
+        4: [
+            {img:"images/anucie-aqui3-200x150.jpg", link:"", alt:"Publicidade 1"},
+            {img:"images/gamefaucet.jpg", link:"https://gamefaucet.fun/?r=33554", alt:"Gamefaucet"},
+            {img:"images/fcj-faucets.jpg", link:"https://faucet.cryptojobss.com/r/Fv3A2li", alt:"FCJ-faucets"},
+            {img:"images/dgb-autofaucet.jpg", link:"https://is2btc.com?r=ednelson80", alt:"dgb-autofaucet"},
+            {img:"images/faucetmint.jpg", link:"https://faucetmint.com/index.php?ref=775", alt:"faucetmint"}
+        ]
+
+    };
+
+    // SORTEIO INDEPENDENTE PARA CADA ESPAÇO
+    document.querySelectorAll("#banners-aleatorios .banner-slot")
+        .forEach(function(slot) {
+
+            const lista = banners[slot.dataset.slot];
+
+            const banner = lista[Math.floor(Math.random() * lista.length)];
+
+            const link = document.createElement("a");
+            link.href = banner.link || "#";
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+
+            const img = document.createElement("img");
+            img.src = banner.img;
+            img.alt = banner.alt;
+            img.loading = "lazy";
+
+            link.appendChild(img);
+            slot.appendChild(link);
+
+        });
+
+})();
+</script>
+
+   <section class="section" id="faucets">
+     <h2>🚰 Central de Faucets — acumule satoshis e outras criptos</h2>
+     <p class="section-intro">Acesse diretórios e plataformas de recompensas em um só lugar. Confira regras, taxas, reputação e valor mínimo de saque antes de começar.</p>
+     <div class="faucet-list">
+      <article class="faucet">
+       <img class="faucet-logo" src="images/diretorio.jpg" alt="Logo Lista Faucet"><div class="faucet-info"><strong>Lista Faucet</strong><small>Diretório para descobrir faucets, sites de recompensas e novas oportunidades.</small><span class="faucet-tag">Diretório</span></div>
+       <!-- [ALTERAR LINK] Exemplo fictício; substitua pela URL real da sua página de faucets. -->
+        <a href="diretorio-faucets.html" target="_blank" rel="noopener noreferrer">Visitar ↗</a>
+      </article>
+      <article class="faucet">
+       <img class="faucet-logo" src="images/dutchfaucet.jpg" alt="Logo DutchyCorp"><div class="faucet-info"><strong>DutchyCorp Autofaucet</strong><small>Plataforma com faucet, PTC, shortlinks e diferentes formas de recompensa.</small><span class="faucet-tag">Faucet · PTC · Shortlink</span></div>
+       <!-- [LINK REAL/EDITÁVEL] Seu link de indicação DutchyCorp. -->
+        <a href="https://autofaucet.dutchycorp.space/?r=Edin" target="_blank" rel="noopener noreferrer">Visitar ↗</a>
+      </article>
+      <article class="faucet">
+       <img class="faucet-logo" src="images/viefaucet.jpg" alt="Logo Vie Faucet"><div class="faucet-info"><strong>Vie Faucet</strong><small>Vie Faucet é uma torneira de criptomoeda onde as pessoas podem ganhar criptomoeda grátis.</small><span class="faucet-tag">Faucet · PTC · Shortlink </span></div>
+       <!-- [LINK REAL/EDITÁVEL] Confira se este link de indicação continua válido. -->
+        <a href="https://viefaucet.com?r=6ac57e5cc8a8976971812eeb" target="_blank" rel="noopener noreferrer">Visitar ↗</a>
+      </article>
+      <article class="faucet faucet-placeholder">
+       <img class="faucet-logo" src="images/adbtc.jpg" alt="Logo adBTC"><div class="faucet-info"><strong>adBTC</strong><small>Plataforma com PTC, assisir videos e shortlinks.</small><span class="faucet-tag"> PTC · Shortlink</span></div>
+            <!-- [LINK REAL/EDITÁVEL] Confira se este link de indicação continua válido. -->
+        <a href="https://r.adbtc.top/3200289" target="_blank" rel="noopener noreferrer">Visitar ↗</a>
+      </article>
+     </div>
+    </section>
+
+   
+<section class="section" id="tutoriais">
+    <h2>📚 Guias e tutoriais</h2>
+
+    <div class="cards">
+
+        <article class="card">
+            <h3>Começando com faucets</h3>
+            <p>Entenda como funcionam recompensas, temporizadores, limites e saques.</p>
+            <a href="comecando-faucets.html" class="btn">📖 Acessar guia</a>
+        </article>
+
+        <article class="card">
+            <h3>Segurança cripto</h3>
+            <p>Nunca informe senha ou frase-semente. Desconfie de promessas de lucro garantido.</p>
+            <a href="seguranca-cripto.html" class="btn">📖 Acessar guia</a>
+        </article>
+
+        <article class="card">
+            <h3>Bitcoin e altcoins</h3>
+            <p>Aprenda sobre carteiras, taxas, redes, supply e fundamentos dos projetos.</p>
+            <a href="bitcoin-altcoins.html" class="btn">📖 Acessar guia</a>
+        </article>
+
+    </div>
+</section>
+
+
+   <section class="section" id="noticias">
+    <h2>📰 Notícias — Brasil e mundo</h2>
+    <p class="section-intro">Manchetes carregadas de feeds RSS. Se uma fonte estiver fora do ar, as demais continuam disponíveis.</p>
+    <div class="news-tools" id="newsFilters">
+     <button class="active" data-filter="Todas">Todas as notícias</button><button data-filter="Cripto">Cripto</button>
+     <button data-filter="Militar">Militar</button>
+    </div>
+    <div class="news-grid" id="news"><div class="status">Carregando notícias...</div></div>
+    <p class="info-note">As notícias pertencem aos seus respectivos veículos. Clique no título para abrir a publicação original.</p>
+   </section>
+
  
+
+   <section class="section" id="doacoes">
+     <h2>⚡ Apoie o Portal Top Crypto</h2>
+     <div class="panel donation">
+      <div>
+       <h3 style="margin-top:0;color:var(--gold)">Ajude a manter o projeto</h3>
+       <p class="muted">Sua contribuição ajuda com hospedagem, manutenção e novos conteúdos. Toda doação é voluntária. Escolha uma criptomoeda para visualizar o QR Code; o valor fica a seu critério na carteira.</p>
+       <div class="donation-coins" id="donationCoins" aria-label="Escolha a criptomoeda para doar">
+        <button class="coin-option" type="button" data-coin="lightning"><img src="https://cdn.jsdelivr.net/gh/spothq/cryptocurrency-icons@master/128/color/btc.png" alt=""><span><strong>Bitcoin</strong><small>Lightning</small></span></button>
+        <button class="coin-option" type="button" data-coin="btc"><img src="https://cdn.jsdelivr.net/gh/spothq/cryptocurrency-icons@master/128/color/btc.png" alt=""><span><strong>Bitcoin</strong><small>On-chain</small></span></button>
+        <button class="coin-option" type="button" data-coin="ltc"><img src="https://cdn.jsdelivr.net/gh/spothq/cryptocurrency-icons@master/128/color/ltc.png" alt=""><span><strong>Litecoin</strong><small>LTC</small></span></button>
+        <button class="coin-option" type="button" data-coin="usdt"><img src="https://cdn.jsdelivr.net/gh/spothq/cryptocurrency-icons@master/128/color/usdt.png" alt=""><span><strong>Tether</strong><small>USDT · TRC20</small></span></button>
+        <button class="coin-option" type="button" data-coin="dgb"><img src="https://cdn.jsdelivr.net/gh/spothq/cryptocurrency-icons@master/128/color/dgb.png" alt=""><span><strong>DigiByte</strong><small>DGB</small></span></button>
+        <button class="coin-option" type="button" data-coin="doge"><img src="https://cdn.jsdelivr.net/gh/spothq/cryptocurrency-icons@master/128/color/doge.png" alt=""><span><strong>Dogecoin</strong><small>DOGE</small></span></button>
+        <button class="coin-option" type="button" data-coin="sol"><img src="https://cdn.jsdelivr.net/gh/spothq/cryptocurrency-icons@master/128/color/sol.png" alt=""><span><strong>Solana</strong><small>SOL</small></span></button>
+        <button class="coin-option" type="button" data-coin="pol"><img src="https://cdn.jsdelivr.net/gh/spothq/cryptocurrency-icons@master/128/color/matic.png" alt=""><span><strong>Polygon</strong><small>POL</small></span></button>
+        <button class="coin-option" type="button" data-coin="depix"><span class="coin-letter-logo" aria-hidden="true">D₱</span><span><strong>DePix</strong><small>Liquid Network</small></span></button>
+       </div>
+       <p class="info-note" style="margin-top:12px">Não existe valor predefinido. Informe a quantia desejada diretamente na sua carteira, quando ela solicitar.</p>
+      </div>
+      <div class="qr-box" id="qrResult" aria-live="polite"><p class="muted">Selecione uma criptomoeda para exibir o QR Code de doação.</p></div>
+     </div>
+    </section>
+  </div>
+
+  <aside class="side" aria-label="Publicidade direita">
+   <!-- [ALTERAR LINK + IMAGEM] Troque o href e o src fictícios pelo link e imagem do anunciante. -->
+    <div class="ad square"><a href="https://viefaucet.com?r=6ac57e5cc8a8976971812eeb" target="_blank" rel="noopener noreferrer"><img src="images/viefauce200x200.gif" alt="Anúncio direito 1"></a><small></small><span class="edit-hint">Viefaucet</span></div>
+   <!-- [ALTERAR LINK + IMAGEM] Troque o href e o src fictícios pelo link e imagem do anunciante. -->
+    <div class="ad square"><a href="https://autofaucet.dutchycorp.space/?r=Edin" target="_blank" rel="noopener noreferrer"><img src="images/autofaucetdust200x200.gif" alt=""></a><small></small><span class="edit-hint">Dutchycorp</span></div>
+  </aside>
+ </div>
+</main>
+
+<footer id="contato">
+ <p><strong>PORTAL TOP CRYPTO</strong> informação, faucets, rádio e comunidade.</p>
+ <!-- [ALTERAR LINKS] Troque o e-mail e o canal do YouTube pelos seus dados reais. -->
+  <p>Contato: <a href="mailto:radioredpill@proton.me">radioredpill@proton.me</a> · <a href="https://www.youtube.com/@Top-Crypto10" target="_blank" rel="noopener">YouTube</a></p>
+ <p>© <span id="year"></span> Portal Top Crypto. Todos os direitos reservados.</p>
+ <p><small>Conteúdo informativo. Criptoativos envolvem riscos. Faucets não garantem renda. Pesquise antes de usar qualquer serviço.</small></p>
+</footer>
+
+<script>
+/* CONFIGURAÇÕES: personalize aqui seus endereços e feeds */
+// [ALTERAR LINK DA RÁDIO] Coloque aqui a URL do seu streaming.
+const STREAM_URL = 'https://stream.zeno.fm/acudsaq9tytvv';
+// EDITE SOMENTE ESTA LINHA PARA ALTERAR O ENDEREÇO DE DOAÇÃO:
+const DONATION_WALLETS = {
+  lightning: {name:'Bitcoin Lightning', ticker:'BTC · Lightning', address:'thewren57@walletofsatoshi.com', qr:'thewren57@walletofsatoshi.com', note:'QR com seu Lightning Address. Se a carteira não reconhecer o endereço pelo QR, copie e cole o endereço na função Lightning.'},
+  btc: {name:'Bitcoin On-chain', ticker:'BTC', address:'1MZ1d5G81dwvJ3FAehAaDTX6mGVFatc7X2', qr:'bitcoin:1MZ1d5G81dwvJ3FAehAaDTX6mGVFatc7X2', note:'Rede Bitcoin (on-chain). Confira a rede Bitcoin na carteira antes de enviar.'},
+  ltc: {name:'Litecoin', ticker:'LTC', address:'MF7mLQBwSQtDQhQteHFpdaDmDhrLE5bQV5', qr:'litecoin:MF7mLQBwSQtDQhQteHFpdaDmDhrLE5bQV5', note:'Rede Litecoin. Não envie por outra rede.'},
+  usdt: {name:'Tether', ticker:'USDT · TRC20', address:'THy2NnEsP7qDoMKYzVHBRW8GCFRmYyQEjJ', qr:'tron:THy2NnEsP7qDoMKYzVHBRW8GCFRmYyQEjJ', note:'USDT pela rede TRON (TRC20). Selecione TRC20 na carteira. Este endereço também é o endereço TRON informado.'},
+  dgb: {name:'DigiByte', ticker:'DGB', address:'DBFJP6KNQdAxGqGbqPh8tPCQS5z6t2jKCR', qr:'DBFJP6KNQdAxGqGbqPh8tPCQS5z6t2jKCR', note:'Rede DigiByte. Confira a rede antes de enviar.'},
+  doge: {name:'Dogecoin', ticker:'DOGE', address:'DQnfkFwABBA8Pm5faqBVEsckspTEemU66g', qr:'dogecoin:DQnfkFwABBA8Pm5faqBVEsckspTEemU66g', note:'Rede Dogecoin. Não envie por outra rede.'},
+  sol: {name:'Solana', ticker:'SOL', address:'5Un6XPZAcQ71eF7TNQHAHGLmNqtTXftoca3ygZCgtkPg', qr:'solana:5Un6XPZAcQ71eF7TNQHAHGLmNqtTXftoca3ygZCgtkPg', note:'Rede Solana. Confira a rede Solana na carteira.'},
+  pol: {name:'Polygon', ticker:'POL', address:'0xaA2A0Cb36D3531D57eE822E998432cdCD3e3dcB0', qr:'ethereum:0xaA2A0Cb36D3531D57eE822E998432cdCD3e3dcB0', note:'Token POL na rede Polygon. Confirme a rede Polygon na carteira antes de enviar.'},
+  depix: {name:'DePix', ticker:'DePix · Liquid', address:'lq1qqg22f5rejqk2zxy8r7qv66qjwx4w7jvwm7aqpdqwmfwe0ssjjufgfkz5d33hhtp37llwhgwz5vhfnjscfhjdxdgwhwztrc8kn', qr:'lq1qqg22f5rejqk2zxy8r7qv66qjwx4w7jvwm7aqpdqwmfwe0ssjjufgfkz5d33hhtp37llwhgwz5vhfnjscfhjdxdgwhwztrc8kn', note:'Endereço informado para DePix na Liquid Network. Confirme que sua carteira está usando a rede Liquid.'}
 };
+const RSS_FEEDS = [
+ {url:'https://cointelegraph.com/rss',cat:'Cripto'},
+ {url:'https://decrypt.co/feed',cat:'Cripto'},
+ {url:'https://bitcoinmagazine.com/.rss/full/',cat:'Cripto'},
+ {url:'https://livecoins.com.br/feed/',cat:'Cripto'},
+ {url:'https://portaldobitcoin.uol.com.br/feed/',cat:'Cripto'},
+ {url:'https://g1.globo.com/economia/rss2.xml',cat:'Economia'},
+ {url:'https://feeds.bbci.co.uk/news/world/rss.xml',cat:'Geopolítica'},
+ {url:'https://www.defensenews.com/arc/outboundfeeds/rss/',cat:'Militar'}
+];
 
-const coinsGrid = document.getElementById('coinsGrid');
-const coinPanel = document.getElementById('coinPanel');
-const coinTitle = document.getElementById('coinTitle');
-const coinSubtitle = document.getElementById('coinSubtitle');
-const faucetTable = document.getElementById('faucetTable').querySelector('tbody');
+/* Player de rádio */
+const audio = document.getElementById('radioAudio');
+audio.src = STREAM_URL;
+const playButtons = [document.getElementById('radioPlay')];
+function updateRadio(playing,message){
+ playButtons.forEach(b=>b.textContent=playing?'⏸ Pausar':'▶ Ouvir');
+ document.getElementById('radioStatus').textContent=message;
+}
+async function toggleRadio(){
+ if(!audio.paused){audio.pause();updateRadio(false,'Transmissão pausada');return;}
+ updateRadio(false,'Conectando à rádio...');
+ try{await audio.play();updateRadio(true,'Ao vivo');}
+ catch(e){updateRadio(false,'Não foi possível conectar. Tente novamente.');}
+}
+playButtons.forEach(b=>b.addEventListener('click',toggleRadio));
+audio.addEventListener('play',()=>updateRadio(true,'Ao vivo'));
+audio.addEventListener('pause',()=>updateRadio(false,'Transmissão pausada'));
+audio.addEventListener('error',()=>updateRadio(false,'Erro no streaming; tente novamente mais tarde.'));
 
-for (const key in coins){
-  const c = coins[key];
-  const div = document.createElement('div');
-  div.className = 'coin';
-  div.style.background = `linear-gradient(135deg,${c.color},${c.color}aa)`;
-  div.innerHTML = `<div class='badge' style='background:${c.color}'>${c.name[0]}</div>
-                   <div><div class='meta'>${c.name}</div><div class='sub'>Faucets</div></div>`;
-  div.onclick = ()=>showCoin(key);
-  coinsGrid.appendChild(div);
+/* Banner rotativo */
+(()=>{
+ const slides=[...document.querySelectorAll('.slide')],dots=[...document.querySelectorAll('.dot')];
+ let current=0,timer;
+ function show(i){current=(i+slides.length)%slides.length;slides.forEach((s,n)=>s.classList.toggle('active',n===current));dots.forEach((d,n)=>d.classList.toggle('active',n===current));}
+ function restart(){clearInterval(timer);timer=setInterval(()=>show(current+1),15000);}
+ dots.forEach(d=>d.addEventListener('click',()=>{show(Number(d.dataset.slide));restart();}));
+ restart();
+})();
+
+
+/* COTAÇÕES COM FONTES ALTERNATIVAS E ATUALIZAÇÃO AUTOMÁTICA */
+
+let btcUpdating = false;
+
+async function fetchJSON(url) {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 10000);
+
+    try {
+        const response = await fetch(url, {
+            cache: 'no-store',
+            signal: controller.signal
+        });
+
+        if (!response.ok) throw new Error('API indisponível');
+
+        return await response.json();
+    } finally {
+        clearTimeout(timeout);
+    }
 }
 
-function showCoin(key){
-  const c = coins[key];
-  coinTitle.textContent = c.name;
-  coinSubtitle.textContent = 'Faucets disponíveis';
-  faucetTable.innerHTML = '';
-  c.sample.forEach(f=>{
-    const tr = document.createElement('tr');
-    tr.innerHTML = `<td>${f.name}</td><td>${f.reward}</td><td>${f.time}</td><td>${f.status}</td>
-                    <td><a href='${f.link}' target='_blank'>Visitar</a></td>`;
-    faucetTable.appendChild(tr);
+async function loadBTC() {
+    if (btcUpdating) return;
+    btcUpdating = true;
+
+    const price = document.getElementById('btc-price');
+    const change = document.getElementById('btc-change');
+
+    const sources = [
+        async () => {
+            const d = await fetchJSON(
+                'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true&_=' + Date.now()
+            );
+            return {
+                value: Number(d.bitcoin.usd),
+                variation: Number(d.bitcoin.usd_24h_change),
+                source: 'CoinGecko'
+            };
+        },
+
+        async () => {
+            const d = await fetchJSON(
+                'https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT&_=' + Date.now()
+            );
+            return {
+                value: Number(d.price),
+                variation: null,
+                source: 'Binance'
+            };
+        },
+
+        async () => {
+            const d = await fetchJSON(
+                'https://api.coinbase.com/v2/prices/BTC-USD/spot'
+            );
+            return {
+                value: Number(d.data.amount),
+                variation: null,
+                source: 'Coinbase'
+            };
+        }
+    ];
+
+    try {
+        let result = null;
+
+        for (const source of sources) {
+            try {
+                result = await source();
+                if (Number.isFinite(result.value) && result.value > 0) break;
+                result = null;
+            } catch (e) {
+                continue;
+            }
+        }
+
+        if (!result) throw new Error('Todas as fontes falharam');
+
+        price.textContent = new Intl.NumberFormat('pt-BR', {
+            style: 'currency',
+            currency: 'USD',
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2
+        }).format(result.value);
+
+        const now = new Date().toLocaleTimeString('pt-BR');
+
+        if (result.variation !== null && Number.isFinite(result.variation)) {
+            change.textContent =
+                '24h: ' +
+                (result.variation >= 0 ? '+' : '') +
+                result.variation.toFixed(2) +
+                '% | ' + result.source + ' | ' + now;
+        } else {
+            change.textContent =
+                result.source + ' | Atualizado às ' + now;
+        }
+
+    } catch (e) {
+        change.textContent = 'Falha na consulta. Tentaremos novamente.';
+    } finally {
+        btcUpdating = false;
+    }
+}
+
+/* Cotação do dólar */
+let usdUpdating = false;
+
+async function loadUSD() {
+    if (usdUpdating) return;
+    usdUpdating = true;
+
+    const price = document.getElementById('usd-price');
+    const update = document.getElementById('usd-update');
+
+    try {
+        const d = await fetchJSON(
+            'https://economia.awesomeapi.com.br/json/last/USD-BRL'
+        );
+
+        const value = Number(d.USDBRL.bid);
+
+        if (!Number.isFinite(value) || value <= 0) {
+            throw new Error('Cotação inválida');
+        }
+
+        price.textContent = new Intl.NumberFormat('pt-BR', {
+            style: 'currency',
+            currency: 'BRL'
+        }).format(value);
+
+        update.textContent =
+            'Última consulta: ' +
+            new Date().toLocaleTimeString('pt-BR');
+
+    } catch (e) {
+        update.textContent = 'Cotação temporariamente indisponível';
+    } finally {
+        usdUpdating = false;
+    }
+}
+
+/* Primeira consulta */
+loadBTC();
+loadUSD();
+
+/* Atualização a cada 60 segundos */
+setInterval(loadBTC, 60000);
+setInterval(loadUSD, 60000);
+
+/* Atualiza imediatamente quando a pessoa retorna à página */
+document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) {
+        loadBTC();
+        loadUSD();
+    }
+});
+
+/* Atualização quando a conexão retorna */
+window.addEventListener('online', () => {
+    loadBTC();
+    loadUSD();
+});
+
+
+/* Notícias RSS. RSS2JSON é um serviço intermediário; pode ter limite de uso. */
+let allNews=[];
+const newsBox=document.getElementById('news');
+const escapeHTML=s=>String(s||'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+async function loadNews(){
+ newsBox.innerHTML='<div class="status">Buscando manchetes nos feeds...</div>';
+ const results=await Promise.all(RSS_FEEDS.map(async feed=>{
+  try{
+   const url='https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(feed.url);
+   const response=await fetch(url);if(!response.ok)throw Error('Feed indisponível');
+   const data=await response.json();
+   return (data.items||[]).slice(0,5).map(item=>({title:item.title,link:item.link,date:item.pubDate,source:data.feed?.title||new URL(feed.url).hostname,cat:feed.cat}));
+  }catch(e){return [];}
+ }));
+ allNews=results.flat().filter(n=>n.title&&n.link).sort((a,b)=>new Date(b.date)-new Date(a.date));
+ document.getElementById('tickerText').textContent=allNews.slice(0,18).map(n=>' • '+n.title).join('')||'Acompanhe as notícias e atualize a página mais tarde.';
+ renderNews('Todas');
+}
+function renderNews(filter){
+ const list=filter==='Todas'?allNews:allNews.filter(n=>n.cat===filter);
+ if(!list.length){newsBox.innerHTML='<div class="status">Não foi possível carregar notícias desta categoria agora. Tente novamente mais tarde.</div>';return;}
+ newsBox.innerHTML=list.slice(0,30).map(n=>`<article class="news-item"><span class="category">${escapeHTML(n.cat)}</span><a href="${escapeHTML(n.link)}" target="_blank" rel="noopener noreferrer">${escapeHTML(n.title)}</a><small>${escapeHTML(n.source)} · ${n.date?new Date(n.date).toLocaleString('pt-BR'):''}</small></article>`).join('');
+}
+document.getElementById('newsFilters').addEventListener('click',e=>{
+ const b=e.target.closest('button[data-filter]');if(!b)return;
+ document.querySelectorAll('#newsFilters button').forEach(x=>x.classList.toggle('active',x===b));
+ renderNews(b.dataset.filter);
+});
+loadNews();setInterval(loadNews,10*60*1000);
+
+/* Doações: clique em uma moeda para gerar o QR Code. Sem valores predefinidos. */
+const donationResult = document.getElementById('qrResult');
+const donationButtons = document.querySelectorAll('.coin-option');
+
+function generateDonationQR(coinKey) {
+  const wallet = DONATION_WALLETS[coinKey];
+  if (!wallet) return;
+
+  const qrUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=260x260&margin=8&data='
+    + encodeURIComponent(wallet.qr);
+
+  donationResult.innerHTML = `
+    <h3 class="qr-coin-title">${wallet.name}</h3>
+    <img class="qr-image" src="${qrUrl}" alt="QR Code de doação ${wallet.ticker}">
+    <p><strong>${wallet.ticker}</strong></p>
+    <p class="qr-address">${wallet.address}</p>
+    <button class="copy-address" type="button" id="copyDonationAddress">Copiar endereço</button>
+    <p class="info-note">${wallet.note}</p>
+    <p class="info-note">Escolha a quantia diretamente na carteira e confira endereço e rede antes de confirmar.</p>
+  `;
+
+  document.getElementById('copyDonationAddress').addEventListener('click', async () => {
+    const copyButton = document.getElementById('copyDonationAddress');
+    try {
+      await navigator.clipboard.writeText(wallet.address);
+      copyButton.textContent = 'Endereço copiado!';
+    } catch (error) {
+      copyButton.textContent = 'Não foi possível copiar';
+    }
   });
 }
+
+donationButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    donationButtons.forEach(item => {
+      const selected = item === button;
+      item.classList.toggle('active', selected);
+      item.setAttribute('aria-pressed', selected ? 'true' : 'false');
+    });
+    generateDonationQR(button.dataset.coin);
+  });
+});
+
+document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 </body>
 </html>

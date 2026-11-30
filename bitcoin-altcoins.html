@@ -1,0 +1,580 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Aprenda os conceitos básicos de Bitcoin, altcoins, blockchain, carteiras, taxas, supply e fundamentos das criptomoedas.">
+
+<title>Bitcoin e Altcoins | Guia para Iniciantes</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #101827;
+    color: #e5eaf2;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(135deg, #172c48, #075985);
+    padding: 45px 20px;
+    text-align: center;
+    border-bottom: 3px solid #f5b82e;
+}
+
+header h1 {
+    color: #fff;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #d1e7f5;
+    font-size: 16px;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.intro, .section {
+    background: #1a2638;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    border: 1px solid #293a50;
+}
+
+.intro {
+    border-left: 4px solid #f5b82e;
+    background: #1c2b40;
+}
+
+.section h2 {
+    color: #f5b82e;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.section h3 {
+    color: #d1e7f5;
+    margin: 18px 0 8px;
+}
+
+.section p {
+    margin-bottom: 13px;
+}
+
+.section ul, .section ol {
+    padding-left: 25px;
+    margin: 12px 0;
+}
+
+.section li {
+    margin-bottom: 9px;
+}
+
+.tip {
+    background: #24374d;
+    border-left: 4px solid #20b981;
+    padding: 17px;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+.warning {
+    background: #392d25;
+    border-left: 4px solid #f5a623;
+    padding: 17px;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+.danger {
+    background: #3b252d;
+    border-left: 4px solid #ef5350;
+    padding: 17px;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0;
+    font-size: 14px;
+}
+
+.info-table th,
+.info-table td {
+    border: 1px solid #394a60;
+    padding: 12px;
+    text-align: left;
+}
+
+.info-table th {
+    background: #263c56;
+    color: #ffd166;
+}
+
+.info-table td {
+    background: #1d2c40;
+}
+
+.final-box {
+    background: linear-gradient(135deg, #075985, #173b5c);
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 12px;
+    margin: 30px 0;
+}
+
+.final-box h2 {
+    color: #ffd166;
+    margin-bottom: 12px;
+}
+
+.back {
+    display: inline-block;
+    color: #ffd166;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0b1220;
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 35px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    .section, .intro {
+        padding: 18px;
+    }
+
+    .section h2 {
+        font-size: 20px;
+    }
+
+    .info-table {
+        font-size: 12px;
+    }
+
+    .info-table th,
+    .info-table td {
+        padding: 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>₿ Bitcoin e Altcoins</h1>
+    <p>Conheça as criptomoedas, blockchain, carteiras, taxas e fundamentos dos projetos.</p>
+</header>
+
+<main class="container">
+
+<a href="index.html" class="back">← Voltar ao portal</a>
+
+<div class="intro">
+    <h2>🚀 Introdução ao universo das criptomoedas</h2>
+
+    <p>
+    As criptomoedas são ativos digitais que utilizam tecnologias
+    criptográficas para permitir transferências e registros
+    de transações em redes digitais.
+    </p>
+
+    <p>
+    O Bitcoin foi o primeiro grande projeto desse segmento e
+    abriu caminho para milhares de outras criptomoedas,
+    conhecidas como altcoins.
+    </p>
+
+    <p>
+    Neste guia você vai conhecer os principais conceitos
+    para entender esse mercado.
+    </p>
+</div>
+
+<section class="section">
+    <h2>1. O que é Bitcoin?</h2>
+
+    <p>
+    O <strong>Bitcoin (BTC)</strong> é uma moeda digital
+    descentralizada apresentada em 2008 e lançada em 2009.
+    </p>
+
+    <p>
+    Diferentemente das moedas tradicionais, o Bitcoin não
+    depende de um banco central para controlar sua emissão
+    ou validar suas transações.
+    </p>
+
+    <ul>
+        <li>Possui uma rede descentralizada.</li>
+        <li>Utiliza tecnologia blockchain.</li>
+        <li>Tem emissão limitada a aproximadamente 21 milhões de BTC.</li>
+        <li>Permite transferências entre usuários sem intermediários
+        bancários obrigatórios.</li>
+    </ul>
+
+    <div class="tip">
+        💡 O Bitcoin é frequentemente chamado de ouro digital,
+        devido à sua escassez programada e à sua utilização
+        como reserva de valor por alguns investidores.
+    </div>
+</section>
+
+<section class="section">
+    <h2>2. O que são Altcoins?</h2>
+
+    <p>
+    Altcoins são criptomoedas alternativas ao Bitcoin.
+    O termo é utilizado para identificar outros projetos
+    que possuem características e objetivos diferentes.
+    </p>
+
+    <p>Alguns exemplos conhecidos:</p>
+
+    <table class="info-table">
+        <tr>
+            <th>Criptomoeda</th>
+            <th>Símbolo</th>
+            <th>Característica</th>
+        </tr>
+        <tr>
+            <td>Ethereum</td>
+            <td>ETH</td>
+            <td>Contratos inteligentes e aplicações descentralizadas.</td>
+        </tr>
+        <tr>
+            <td>Litecoin</td>
+            <td>LTC</td>
+            <td>Rede de pagamentos digitais.</td>
+        </tr>
+        <tr>
+            <td>Dogecoin</td>
+            <td>DOGE</td>
+            <td>Criptomoeda originada de um meme.</td>
+        </tr>
+        <tr>
+            <td>TRON</td>
+            <td>TRX</td>
+            <td>Infraestrutura para aplicações e ativos digitais.</td>
+        </tr>
+        <tr>
+            <td>Toncoin</td>
+            <td>TON</td>
+            <td>Ecossistema de blockchain e aplicações.</td>
+        </tr>
+    </table>
+
+    <div class="warning">
+        ⚠️ Nem toda altcoin possui utilidade comprovada.
+        Algumas têm alta volatilidade e podem perder grande
+        parte do seu valor.
+    </div>
+</section>
+
+<section class="section">
+    <h2>3. O que é Blockchain?</h2>
+
+    <p>
+    Blockchain é uma tecnologia de registro digital distribuído.
+    As informações são organizadas em blocos conectados
+    criptograficamente, formando uma sequência.
+    </p>
+
+    <p>
+    Em redes públicas, diferentes participantes ajudam a
+    validar e manter o histórico das transações.
+    </p>
+
+    <ul>
+        <li>Registro de transações.</li>
+        <li>Verificação das operações pela rede.</li>
+        <li>Transparência em muitas blockchains públicas.</li>
+        <li>Resistência à alteração indevida dos registros.</li>
+    </ul>
+
+    <div class="tip">
+        💡 Imagine um livro de registros compartilhado:
+        várias pessoas possuem cópias e podem verificar
+        as informações registradas.
+    </div>
+</section>
+
+<section class="section">
+    <h2>4. O que são carteiras de criptomoedas?</h2>
+
+    <p>
+    As carteiras digitais permitem administrar suas chaves
+    e interagir com redes de criptomoedas.
+    Elas não armazenam moedas fisicamente: os ativos
+    ficam registrados na blockchain.
+    </p>
+
+    <h3>Hot Wallet</h3>
+    <p>
+    Carteiras conectadas à internet, como aplicativos
+    de celular, extensões de navegador e carteiras online.
+    </p>
+
+    <h3>Cold Wallet</h3>
+    <p>
+    Carteiras cujas chaves são mantidas offline,
+    geralmente em dispositivos físicos ou outros
+    métodos de armazenamento seguro.
+    </p>
+
+    <ul>
+        <li>Proteja suas chaves privadas.</li>
+        <li>Faça cópias seguras da frase-semente.</li>
+        <li>Confira sempre os endereços de recebimento.</li>
+    </ul>
+
+    <div class="warning">
+        Nunca compartilhe sua frase-semente ou chave privada.
+    </div>
+</section>
+
+<section class="section">
+    <h2>5. Entendendo as taxas de rede</h2>
+
+    <p>
+    As taxas são valores cobrados para processar transações
+    em determinadas redes blockchain.
+    </p>
+
+    <p>
+    O valor pode variar conforme a rede, a demanda,
+    a quantidade de dados da transação e outros fatores.
+    </p>
+
+    <ul>
+        <li>Bitcoin: taxas pagas aos mineradores.</li>
+        <li>Ethereum: taxas de gás pagas aos validadores.</li>
+        <li>Outras redes: possuem seus próprios modelos de cobrança.</li>
+    </ul>
+
+    <div class="tip">
+        💡 Antes de sacar criptomoedas de uma faucet ou exchange,
+        verifique se as taxas não consomem uma parte muito grande
+        da sua recompensa.
+    </div>
+</section>
+
+<section class="section">
+    <h2>6. O que significa Supply?</h2>
+
+    <p>
+    Supply representa a quantidade de unidades de uma
+    criptomoeda em circulação ou existente, dependendo
+    da métrica utilizada.
+    </p>
+
+    <h3>Circulating Supply</h3>
+    <p>
+    Quantidade de moedas estimada como disponível em circulação.
+    </p>
+
+    <h3>Total Supply</h3>
+    <p>
+    Quantidade total de moedas já emitidas, descontando
+    unidades permanentemente removidas conforme a metodologia
+    de cada projeto.
+    </p>
+
+    <h3>Max Supply</h3>
+    <p>
+    Quantidade máxima de moedas que poderá existir,
+    quando existe um limite definido no protocolo.
+    </p>
+
+    <div class="tip">
+        💡 Uma moeda com preço baixo não é necessariamente barata.
+        É importante analisar também sua oferta e sua capitalização.
+    </div>
+</section>
+
+<section class="section">
+    <h2>7. O que é Market Cap?</h2>
+
+    <p>
+    Market Cap, ou capitalização de mercado, é uma estimativa
+    do valor total de mercado de uma criptomoeda.
+    </p>
+
+    <p>
+    O cálculo básico é:
+    </p>
+
+    <div class="tip">
+        <strong>Market Cap = Preço atual × Supply em circulação</strong>
+        <p style="margin-top:10px;">
+        Exemplo fictício:
+        </p>
+        <p>
+        Preço: US$ 0,10<br>
+        Supply circulante: 1 bilhão de moedas<br>
+        Capitalização: US$ 100 milhões.
+        </p>
+    </div>
+
+    <p>
+    Essa métrica ajuda a comparar o tamanho relativo
+    de diferentes projetos, mas não representa dinheiro
+    efetivamente investido ou garantido no mercado.
+    </p>
+</section>
+
+<section class="section">
+    <h2>8. O que é mineração?</h2>
+
+    <p>
+    Mineração é o processo utilizado pelo Bitcoin e outras
+    redes Proof of Work para validar blocos e proteger
+    a rede por meio de poder computacional.
+    </p>
+
+    <ul>
+        <li>Mineradores utilizam equipamentos especializados.</li>
+        <li>Competem para encontrar soluções criptográficas.</li>
+        <li>Recebem recompensas e taxas conforme as regras da rede.</li>
+    </ul>
+
+    <p>
+    Nem todas as criptomoedas utilizam mineração.
+    Algumas utilizam Proof of Stake, em que validadores
+    participam da segurança da rede por meio de staking.
+    </p>
+</section>
+
+<section class="section">
+    <h2>9. Como analisar uma criptomoeda?</h2>
+
+    <p>
+    Antes de escolher um projeto, procure entender
+    seus fundamentos e riscos.
+    </p>
+
+    <ul>
+        <li><strong>Utilidade:</strong> qual problema o projeto pretende resolver?</li>
+        <li><strong>Equipe:</strong> existem informações verificáveis sobre os responsáveis?</li>
+        <li><strong>Supply:</strong> qual é a quantidade de moedas existentes e futuras?</li>
+        <li><strong>Tokenomics:</strong> como funciona a emissão e distribuição?</li>
+        <li><strong>Liquidez:</strong> existe volume suficiente para negociar?</li>
+        <li><strong>Segurança:</strong> o projeto possui auditorias e histórico confiável?</li>
+        <li><strong>Desenvolvimento:</strong> existe atividade real e evolução tecnológica?</li>
+        <li><strong>Comunidade:</strong> existe participação legítima de usuários?</li>
+    </ul>
+
+    <div class="warning">
+        ⚠️ Popularidade, preço baixo e promessas de valorização
+        não garantem que uma criptomoeda seja um bom projeto.
+    </div>
+</section>
+
+<section class="section">
+    <h2>10. Onde acompanhar o mercado?</h2>
+
+    <p>
+    Existem plataformas que permitem consultar preços,
+    capitalização, volume, oferta e informações sobre
+    diferentes criptomoedas.
+    </p>
+
+    <ul>
+        <li>
+            <a href="https://coinmarketcap.com/" target="_blank"
+            rel="noopener noreferrer" style="color:#ffd166;">
+            CoinMarketCap
+            </a> — preços, rankings e dados de mercado.
+        </li>
+
+        <li>
+            <a href="https://www.coingecko.com/" target="_blank"
+            rel="noopener noreferrer" style="color:#ffd166;">
+            CoinGecko
+            </a> — cotações, supply e informações de projetos.
+        </li>
+
+        <li>
+            <a href="https://bitcoin.org/" target="_blank"
+            rel="noopener noreferrer" style="color:#ffd166;">
+            Bitcoin.org
+            </a> — informações educativas sobre Bitcoin.
+        </li>
+
+        <li>
+            <a href="https://ethereum.org/" target="_blank"
+            rel="noopener noreferrer" style="color:#ffd166;">
+            Ethereum.org
+            </a> — documentação e informações sobre Ethereum.
+        </li>
+    </ul>
+</section>
+
+<section class="section">
+    <h2>11. Checklist para iniciantes</h2>
+
+    <ul>
+        <li>☑ Entendi a diferença entre Bitcoin e altcoins.</li>
+        <li>☑ Sei o que é blockchain.</li>
+        <li>☑ Conheço a diferença entre Hot Wallet e Cold Wallet.</li>
+        <li>☑ Sei verificar taxas e redes de transferência.</li>
+        <li>☑ Entendo Circulating Supply, Total Supply e Max Supply.</li>
+        <li>☑ Sei calcular uma capitalização de mercado.</li>
+        <li>☑ Conheço os riscos de volatilidade.</li>
+        <li>☑ Sei que nenhuma valorização é garantida.</li>
+    </ul>
+</section>
+
+<div class="final-box">
+    <h2>₿ Conhecimento é o primeiro investimento!</h2>
+
+    <p>
+    O universo das criptomoedas oferece muitas possibilidades,
+    mas também apresenta riscos.
+    </p>
+
+    <p style="color:#ffd166;font-weight:bold;margin-top:15px;">
+    Estude, compare projetos, proteja suas carteiras
+    e nunca invista apenas por empolgação.
+    </p>
+</div>
+
+</main>
+
+<footer>
+    <p>Guia educativo sobre Bitcoin e Altcoins.</p>
+    <p>Conteúdo informativo. Não constitui recomendação de investimento.</p>
+</footer>
+
+</body>
+</html>

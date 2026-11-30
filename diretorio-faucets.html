@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+ <!-- Favicon principal -->
+<link rel="icon" type="image/png" sizes="256x256" href="images/favicon-256.png">
+
+<!-- Compatibilidade com navegadores antigos -->
+<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+
+<!-- Ícone para dispositivos Apple -->
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+
+<!-- Manifesto PWA -->
+<link rel="manifest" href="images/site.webmanifest">
+ <title>Diretório de Faucets | Portal</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #111c2e;
+      --panel2: #17243a;
+      --text: #edf3fb;
+      --muted: #9aabc1;
+      --accent: #f5c542;
+      --line: rgba(255,255,255,.09);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at 50% -10%, #203653 0, var(--bg) 48%);
+      min-height: 100vh;
+    }
+    a { color: inherit; }
+    .container { width: min(1180px, calc(100% - 32px)); margin: auto; }
+    header {
+      padding: 42px 0 28px;
+      text-align: center;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      color: var(--accent); text-transform: uppercase; letter-spacing: 2px;
+      font-size: 12px; font-weight: 800;
+    }
+    h1 { margin: 10px 0; font-size: clamp(28px, 5vw, 42px); }
+    .intro { color: var(--muted); margin: 0 auto; max-width: 650px; line-height: 1.6; }
+    .toolbar {
+      display: flex; gap: 12px; align-items: center; justify-content: space-between;
+      margin: 25px 0 30px; flex-wrap: wrap;
+    }
+    .search-wrap { flex: 1 1 260px; }
+    #search {
+      width: 100%; padding: 14px 16px; border-radius: 10px;
+      border: 1px solid var(--line); background: #111c2e; color: var(--text);
+      font-size: 15px; outline: none;
+    }
+    #search:focus { border-color: var(--accent); }
+    .counter { color: var(--muted); font-size: 13px; }
+    .group { margin: 0 0 36px; }
+    .group-heading {
+      display: flex; align-items: center; gap: 12px; margin-bottom: 16px;
+    }
+    .group-heading h2 { font-size: 19px; margin: 0; }
+    .group-heading::after { content: ""; height: 1px; background: var(--line); flex: 1; }
+    .group-number {
+      display: inline-grid; place-items: center; width: 30px; height: 30px;
+      border-radius: 9px; background: var(--accent); color: #172033; font-weight: 900;
+    }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      min-width: 0; overflow: hidden; border: 1px solid var(--line);
+      background: linear-gradient(145deg, var(--panel2), var(--panel));
+      border-radius: 13px; padding: 12px; text-decoration: none;
+      display: flex; flex-direction: column; transition: transform .18s, border-color .18s;
+    }
+    a.card:hover { transform: translateY(-3px); border-color: rgba(245,197,66,.65); }
+    .image-box {
+      height: 142px; display: grid; place-items: center; overflow: hidden;
+      border-radius: 8px; background: #0a1220;
+    }
+    .image-box img { width: 100%; height: 100%; object-fit: contain; }
+    .card-name { font-weight: 700; font-size: 14px; text-align: center; padding: 12px 4px 3px; }
+    .visit { text-align: center; color: var(--accent); font-size: 12px; margin-top: auto; padding-top: 8px; }
+    .ad-card { border-style: dashed; background: rgba(255,255,255,.025); }
+    .ad-card .image-box { background: #0b1525; }
+    .ad-card .card-name { color: var(--muted); }
+    .ad-label { color: var(--accent); font-size: 11px; text-transform: uppercase; letter-spacing: 1px; text-align: center; padding-top: 5px; }
+    .empty { display: none; text-align: center; color: var(--muted); padding: 35px 10px; }
+    footer { border-top: 1px solid var(--line); margin-top: 42px; padding: 22px 0; color: var(--muted); text-align: center; font-size: 12px; line-height: 1.6; }
+    @media (max-width: 520px) {
+      .container { width: min(100% - 22px, 1180px); }
+      header { padding-top: 30px; }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .card { padding: 8px; }
+      .image-box { height: 112px; }
+      .card-name { font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="eyebrow">Portal • Diretório</div>
+      <h1>💧 Diretório de Faucets</h1>
+      <p class="intro">Encontre sites para coletar criptomoedas. Escolha uma faucet e acesse diretamente pelo botão do card.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <div class="search-wrap">
+        <input id="search" type="search" placeholder="🔎 Pesquisar faucet..." aria-label="Pesquisar faucet">
+      </div>
+      <div class="counter" id="counter" aria-live="polite"></div>
+    </div>
+
+    <div id="directory"></div>
+    <div class="empty" id="empty">Nenhuma faucet encontrada. Tente outro nome.</div>
+  </main>
+
+  <footer>
+    Diretório independente de faucets. Verifique as regras, taxas e condições de cada plataforma antes de utilizar.<br>
+    
+  </footer>
+
+  <script>
+    // Edite este bloco para adicionar, remover ou atualizar faucets.
+    const faucetGroups = {
+      1: [
+        {img:"images/onliaucet.jpg", link:"https://onlyfaucet.com/?r=10940", alt:"Onliaucet"},
+        {img:"images/faucetbravo.jpg", link:"https://faucetbravo.fun/?r=1MZ1d5G81dwvJ3FAehAaDTX6mGVFatc7X2", alt:"Faucetbravo"},
+        {img:"images/satoshi-faucet.jpg", link:"https://satoshifaucet.io/?r=89508", alt:"Satoshi-Faucet 4"},
+        {img:"images/pandafaucet.jpg", link:"https://pandafaucet.com/?ref=25831", alt:"Panda Faucet"}
+      ],
+      2: [
+        {img:"images/faucetpayme.jpg", link:"https://faucetpayme.com/?ref=44023", alt:"Faucetpayme"},
+        {img:"images/viefauce200x200.gif", link:"https://viefaucet.com/?r=6ac57e5cc8a8976971812eeb", alt:"Viefaucet"},
+        {img:"images/faucetpepe.jpg", link:"https://faucetpepe.xyz/?r=11568", alt:"faucetpepe"}
+      ],
+      3: [
+        {img:"images/anucie-aqui4-200x150.jpg", link:"", alt:"Publicidade 1"},
+        {img:"images/99faucet.jpg", link:"https://99faucet.com/?r=37067", alt:"99faucet"},
+        {img:"images/keran.jpg", link:"https://keran.co/index.php?ref=147551", alt:"Keran"},
+        {img:"images/spaceshooter.jpg", link:"https://spaceshooter.net/?r=19683", alt:"spaceshooter"},
+        {img:"images/bagi.jpg", link:"https://bagi.co.in/index.php?ref=136716", alt:"bagi"}
+      ],
+      4: [
+        {img:"images/anucie-aqui3-200x150.jpg", link:"", alt:"Publicidade 1"},
+        {img:"images/gamefaucet.jpg", link:"https://gamefaucet.fun/?r=33554", alt:"Gamefaucet"},
+        {img:"images/fcj-faucets.jpg", link:"https://faucet.cryptojobss.com/r/Fv3A2li", alt:"FCJ-faucets"},
+        {img:"images/dgb-autofaucet.jpg", link:"https://is2btc.com?r=ednelson80", alt:"dgb-autofaucet"},
+        {img:"images/faucetmint.jpg", link:"https://faucetmint.com/index.php?ref=775", alt:"faucetmint"}
+      ]
+    };
+
+    const directory = document.getElementById("directory");
+    const search = document.getElementById("search");
+    const counter = document.getElementById("counter");
+    const empty = document.getElementById("empty");
+
+    function renderDirectory(filter = "") {
+      directory.innerHTML = "";
+      let visibleCount = 0;
+      const term = filter.trim().toLowerCase();
+
+      Object.entries(faucetGroups).forEach(([number, items]) => {
+        const matches = items.filter(item => item.alt.toLowerCase().includes(term));
+        if (!matches.length) return;
+
+        const section = document.createElement("section");
+        section.className = "group";
+        const heading = document.createElement("div");
+        heading.className = "group-heading";
+        heading.innerHTML = `<span class="group-number">${number}</span><h2>Grupo ${number}</h2>`;
+        const grid = document.createElement("div");
+        grid.className = "grid";
+
+        matches.forEach(item => {
+          visibleCount++;
+          const isAd = !item.link;
+          const card = document.createElement(isAd ? "div" : "a");
+          card.className = "card" + (isAd ? " ad-card" : "");
+          if (!isAd) {
+            card.href = item.link;
+            card.target = "_blank";
+            card.rel = "noopener noreferrer sponsored";
+            card.setAttribute("aria-label", "Visitar " + item.alt);
+          }
+
+          const imageBox = document.createElement("div");
+          imageBox.className = "image-box";
+          const img = document.createElement("img");
+          img.src = item.img;
+          img.alt = item.alt;
+          img.loading = "lazy";
+          img.onerror = () => {
+            img.style.display = "none";
+            imageBox.textContent = "Imagem não encontrada";
+            imageBox.style.color = "#9aabc1";
+            imageBox.style.fontSize = "12px";
+          };
+          imageBox.appendChild(img);
+
+          const name = document.createElement("div");
+          name.className = "card-name";
+          name.textContent = item.alt;
+          card.append(imageBox, name);
+
+          if (isAd) {
+            const label = document.createElement("div");
+            label.className = "ad-label";
+            label.textContent = "Espaço disponível";
+            card.appendChild(label);
+          } else {
+            const visit = document.createElement("div");
+            visit.className = "visit";
+            visit.textContent = "Acessar faucet ↗";
+            card.appendChild(visit);
+          }
+          grid.appendChild(card);
+        });
+
+        section.append(heading, grid);
+        directory.appendChild(section);
+      });
+
+      counter.textContent = `${visibleCount} ${visibleCount === 1 ? "item encontrado" : "itens encontrados"}`;
+      empty.style.display = visibleCount ? "none" : "block";
+    }
+
+    search.addEventListener("input", () => renderDirectory(search.value));
+    renderDirectory();
+  </script>
+</body>
+</html>

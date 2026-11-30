@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tutorial básico de segurança em criptomoedas. Aprenda a proteger suas carteiras, senhas e investimentos digitais.">
+<title>Segurança em Criptomoedas | Guia Básico</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #101827;
+    color: #e5eaf2;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(135deg, #172c48, #075985);
+    padding: 45px 20px;
+    text-align: center;
+    border-bottom: 3px solid #f5b82e;
+}
+
+header h1 {
+    color: #fff;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #d1e7f5;
+    font-size: 16px;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.intro, .section {
+    background: #1a2638;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    border: 1px solid #293a50;
+}
+
+.intro {
+    border-left: 4px solid #f5b82e;
+    background: #1c2b40;
+}
+
+.section h2 {
+    color: #f5b82e;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.section p {
+    margin-bottom: 13px;
+}
+
+.section ul, .section ol {
+    padding-left: 25px;
+    margin: 12px 0;
+}
+
+.section li {
+    margin-bottom: 9px;
+}
+
+.tip {
+    background: #24374d;
+    border-left: 4px solid #20b981;
+    padding: 17px;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+.warning {
+    background: #392d25;
+    border-left: 4px solid #f5a623;
+    padding: 17px;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+.danger {
+    background: #3b252d;
+    border-left: 4px solid #ef5350;
+    padding: 17px;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+.final-box {
+    background: linear-gradient(135deg, #075985, #173b5c);
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 12px;
+    margin: 30px 0;
+}
+
+.final-box h2 {
+    color: #ffd166;
+    margin-bottom: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0b1220;
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 35px;
+}
+
+.back {
+    display: inline-block;
+    color: #ffd166;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    .section, .intro {
+        padding: 18px;
+    }
+
+    .section h2 {
+        font-size: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🔐 Segurança em Criptomoedas</h1>
+    <p>Aprenda a proteger suas moedas, carteiras e informações digitais.</p>
+</header>
+
+<main class="container">
+
+    <a href="index.html" class="back">← Voltar ao portal</a>
+
+    <div class="intro">
+        <h2>🛡️ Por que a segurança é importante?</h2>
+
+        <p>
+        As criptomoedas permitem que você tenha controle sobre seus
+        próprios ativos digitais. Porém, essa liberdade também exige
+        responsabilidade.
+        </p>
+
+        <p>
+        Diferentemente de uma conta bancária tradicional, muitas
+        transações com criptomoedas são irreversíveis. Se você enviar
+        moedas para um endereço errado ou perder suas chaves privadas,
+        poderá não conseguir recuperar seus fundos.
+        </p>
+
+        <p>
+        Neste tutorial você aprenderá os cuidados básicos para
+        utilizar carteiras, faucets, exchanges e outros serviços.
+        </p>
+    </div>
+
+    <section class="section">
+        <h2>1. Proteja sua frase-semente</h2>
+
+        <p>
+        A frase-semente (Seed Phrase) é um conjunto de palavras
+        utilizado para recuperar uma carteira de criptomoedas.
+        Quem possui essa frase pode ter acesso aos fundos da carteira.
+        </p>
+
+        <ul>
+            <li>Anote sua frase-semente em papel.</li>
+            <li>Guarde em um local seguro e protegido.</li>
+            <li>Não compartilhe com ninguém.</li>
+            <li>Não envie por WhatsApp, Telegram ou e-mail.</li>
+            <li>Não armazene fotografias dela na nuvem.</li>
+        </ul>
+
+        <div class="danger">
+            🚨 <strong>ATENÇÃO:</strong> nenhuma faucet, suporte
+            técnico ou administrador legítimo precisa da sua
+            frase-semente para liberar recompensas.
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>2. Utilize senhas fortes</h2>
+
+        <p>
+        Uma senha fraca pode facilitar o acesso indevido às suas
+        contas em exchanges, carteiras online e plataformas de faucets.
+        </p>
+
+        <ul>
+            <li>Utilize senhas longas e exclusivas.</li>
+            <li>Combine letras, números e símbolos.</li>
+            <li>Evite datas de nascimento e nomes pessoais.</li>
+            <li>Não utilize a mesma senha em vários sites.</li>
+            <li>Considere utilizar um gerenciador de senhas confiável.</li>
+        </ul>
+
+        <div class="tip">
+            💡 Dica: uma senha longa e exclusiva é muito mais
+            difícil de descobrir por tentativa e erro.
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>3. Ative a autenticação em dois fatores (2FA)</h2>
+
+        <p>
+        A autenticação em dois fatores adiciona uma segunda camada
+        de proteção às suas contas.
+        </p>
+
+        <p>
+        Mesmo que alguém descubra sua senha, poderá encontrar
+        dificuldades para entrar sem o segundo fator de autenticação.
+        </p>
+
+        <ul>
+            <li>Prefira aplicativos autenticadores.</li>
+            <li>Ative o 2FA nas exchanges que oferecem esse recurso.</li>
+            <li>Guarde os códigos de recuperação em local seguro.</li>
+            <li>Evite depender exclusivamente de SMS quando houver
+            alternativas mais seguras.</li>
+        </ul>
+    </section>
+
+    <section class="section">
+        <h2>4. Cuidado com sites falsos e phishing</h2>
+
+        <p>
+        Golpistas criam páginas falsas que imitam exchanges,
+        carteiras e faucets conhecidas para roubar senhas
+        e informações pessoais.
+        </p>
+
+        <ul>
+            <li>Confira o endereço do site antes de entrar.</li>
+            <li>Desconfie de links enviados por desconhecidos.</li>
+            <li>Não clique em anúncios suspeitos.</li>
+            <li>Utilize favoritos para acessar seus serviços.</li>
+            <li>Não instale extensões desconhecidas no navegador.</li>
+        </ul>
+
+        <div class="warning">
+            ⚠️ Ter HTTPS e o cadeado no navegador não significa
+            que um site seja legítimo. Sites fraudulentos também
+            podem utilizar certificados de segurança.
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>5. Cuidado com promessas de ganhos fáceis</h2>
+
+        <p>
+        Existem muitos golpes que prometem multiplicar Bitcoin,
+        dobrar depósitos ou garantir lucros elevados em pouco tempo.
+        </p>
+
+        <ul>
+            <li>Desconfie de promessas de lucro garantido.</li>
+            <li>Não envie criptomoedas para receber valores maiores.</li>
+            <li>Evite investimentos com pressão para depositar rapidamente.</li>
+            <li>Pesquise a reputação da plataforma.</li>
+            <li>Não confie apenas em depoimentos e comprovantes publicados.</li>
+        </ul>
+
+        <div class="danger">
+            🚨 Se alguém promete devolver o dobro do Bitcoin
+            enviado, provavelmente está tentando aplicar um golpe.
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>6. Confira endereços e redes antes de transferir</h2>
+
+        <p>
+        Antes de realizar uma transferência, verifique cuidadosamente
+        o endereço de destino e a rede utilizada.
+        </p>
+
+        <ul>
+            <li>Confira os primeiros e últimos caracteres do endereço.</li>
+            <li>Verifique se a rede de envio é compatível com a rede de recebimento.</li>
+            <li>Confira as taxas antes de confirmar.</li>
+            <li>Faça um pequeno teste quando o valor justificar esse cuidado.</li>
+            <li>Nunca confie apenas no nome ou símbolo da moeda.</li>
+        </ul>
+
+        <div class="warning">
+            ⚠️ Algumas redes possuem endereços semelhantes,
+            mas não são necessariamente compatíveis.
+            Uma transferência incorreta pode causar perda dos fundos.
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>7. Segurança ao utilizar faucets</h2>
+
+        <p>
+        Faucets podem ser úteis para acumular pequenas quantidades
+        de criptomoedas, mas também exigem atenção.
+        </p>
+
+        <ul>
+            <li>Utilize plataformas com reputação verificável.</li>
+            <li>Não informe sua frase-semente para receber recompensas.</li>
+            <li>Não instale programas exigidos por sites suspeitos.</li>
+            <li>Evite fornecer permissões desnecessárias à sua carteira.</li>
+            <li>Confira as condições de saque antes de acumular grandes saldos.</li>
+        </ul>
+    </section>
+
+    <section class="section">
+        <h2>8. Mantenha seus dispositivos protegidos</h2>
+
+        <ul>
+            <li>Mantenha o sistema operacional atualizado.</li>
+            <li>Utilize um navegador atualizado.</li>
+            <li>Evite programas piratas e arquivos desconhecidos.</li>
+            <li>Utilize proteção contra malware.</li>
+            <li>Evite acessar carteiras em computadores públicos.</li>
+            <li>Não conecte carteiras a sites desconhecidos.</li>
+        </ul>
+    </section>
+
+    <section class="section">
+        <h2>9. Checklist básico de segurança</h2>
+
+        <p>Antes de utilizar qualquer plataforma, confira:</p>
+
+        <ul>
+            <li>☑ Minha senha é forte e exclusiva.</li>
+            <li>☑ Minha frase-semente está protegida.</li>
+            <li>☑ Ativei o 2FA quando disponível.</li>
+            <li>☑ Estou acessando o site correto.</li>
+            <li>☑ Verifiquei a rede e o endereço de saque.</li>
+            <li>☑ Não compartilhei informações confidenciais.</li>
+            <li>☑ Conheço as taxas e condições da plataforma.</li>
+        </ul>
+    </section>
+
+    <div class="final-box">
+        <h2>🔐 Sua segurança depende de você!</h2>
+
+        <p>
+        No universo das criptomoedas, conhecimento e prevenção
+        são tão importantes quanto acumular moedas.
+        </p>
+
+        <p style="color:#ffd166;font-weight:bold;margin-top:15px;">
+        Proteja suas chaves. Verifique seus links.
+        Pense antes de confirmar qualquer transação.
+        </p>
+    </div>
+
+</main>
+
+<footer>
+    <p>Guia educativo sobre Segurança em Criptomoedas.</p>
+    <p>Informação e prevenção para quem está começando no mundo cripto.</p>
+</footer>
+
+</body>
+</html>
